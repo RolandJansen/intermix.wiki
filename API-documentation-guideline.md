@@ -5,7 +5,7 @@ Intermix uses [JSDOC](https://github.com/jsdoc3/jsdoc) to produce API documentat
 ### Classes
 
 Should begin with the description of the class. It should have a constructor tag and param tags
-for every argument. There should be also one or more example tags to illustrate the usage:
+for arguments. There should be also one or more example tags to illustrate the usage:
 
     /**
      * Represents a book.
