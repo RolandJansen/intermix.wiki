@@ -1,4 +1,4 @@
-This is already part of npm so there is no need to use a dedicated task runner or custom script here. This is what `npm version` does:
+This is already part of npm so there is no need to use an additional task runner or custom script here. This is what `npm version` does:
 
     $ npm version patch    # 1.1.1 -> 1.1.2
     $ npm version minor    # 1.1.1 -> 1.2.0
