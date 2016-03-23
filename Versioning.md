@@ -4,7 +4,7 @@ This is already part of npm so there is no need to use an additional task runner
     $ npm version minor    # 1.1.1 -> 1.2.0
     $ npm version major    # 1.1.1 -> 2.0.0
 
-In detail, the command `npm version` increases the version number in package.json, sets a new git tag and does a git commit. Then you have to manually push the changes and publish things to the npm repo. Here is an example:
+The command `npm version` increases the version number in package.json, sets a new git tag and does a git commit. Then you have to manually push the changes and publish things to the npm repo. Here is an example:
 
       $ npm version minor
       $ git push
