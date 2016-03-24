@@ -7,7 +7,7 @@ This implies various problems because the mocked require statements should work 
 In the tests, the original proxyquire syntax can be used like this:
 
     require('web-audio-test-api');
-    var proxyquire =  require('proxyquire');
+    var proxyquire = require('proxyquire');
     var Sound = proxyquire('../../src/Sound.js', { 'core': global.AudioContext });
 
 where `global.AudioContext` is the mocked api. To get this working in karma, the proxyquire-universal plugin was added to karma.conf.js:
