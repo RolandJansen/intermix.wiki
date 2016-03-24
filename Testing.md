@@ -19,5 +19,5 @@ where `global.AudioContext` is the mocked api. To get this working in karma, the
       transform: [ ['eslintify', {'continuous': true}] ]
     }
 
-
+However, the drawbacks are that require calls can't be overridden globally and the require cache can't be disabled (which doesn't matter for intermix.js).
     
