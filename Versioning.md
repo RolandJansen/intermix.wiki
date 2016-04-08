@@ -6,9 +6,13 @@ This is already part of npm so there is no need to use an additional task runner
 
 The command `npm version` increases the version number in package.json, sets a new git tag and does a git commit. Then you have to manually push the changes and publish things to the npm repo. Here is an example:
 
-      $ npm version minor
-      $ git push
-      $ npm publish
+    $ npm version minor
+    $ git push <--follow-tags>
+    $ npm publish
+
+You can drop the --follow-tags flag by setting it in your config:
+
+    $ git config --global push.followTags true
 
 Patch versions shouldn't be published to the npm repo or get a git tag. They are used for nightly builds only. So this is what you do for a new patch version:
 
