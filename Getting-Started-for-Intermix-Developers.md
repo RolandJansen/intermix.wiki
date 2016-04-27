@@ -40,6 +40,6 @@ Intermix uses the npm task runner which makes things very simple. Tasks are spec
 
 Not all of these tasks work on the Windows command line so there are specific tasks for that with the postfix :cmd.
 
-    $ npm run test:cmd        -> same as 'npm test'
-    $ npm run watch:cmd       -> same as 'npm run watch'
-    $ npm run test:karma:cmd  -> same as 'npm run test:karma'
+    > npm run test:cmd        -> same as 'npm test'
+    > npm run watch:cmd       -> same as 'npm run watch'
+    > npm run test:karma:cmd  -> same as 'npm run test:karma'
