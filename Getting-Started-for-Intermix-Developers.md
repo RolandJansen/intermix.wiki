@@ -10,7 +10,6 @@ The repository structure is straight forward:
 
     /demo          -> html demos
     /dist          -> compiled files for distribution
-    /node_modules  -> local development dependencies (not part of the repo)
     /src           -> javascript source files
     /test          -> unit tests written for jasmine bdd
 
