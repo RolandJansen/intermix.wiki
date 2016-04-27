@@ -30,7 +30,7 @@ and finally some configuration files:
 
 # Tasks
 
-Intermix uses the npm task runner which makes things very simple. Tasks are specified in the "scripts" section in the file package.json. The main task blocks are build, watch and test. Windows specific tasks have the postfix :cmd. Tests run on the server by default but they can also be run in chrome with karma.
+Intermix uses the npm task runner which makes things very simple. Tasks are specified in the "scripts" section in the file package.json. The main task blocks are build, watch and test. Tests are run on the server by default but they can also be run in chrome with karma.
 
     $ npm test            -> shortcut for 'npm run test', runs test and coverage on node.js
     $ npm run build       -> build files for distribution, including a minified version and sourcemaps
