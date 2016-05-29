@@ -3,7 +3,7 @@ These are just notes for me to design audio components. See [#48](../issues/48).
 I think that all routing elements should be implemented within intermix. Modules are problematic because the more concrete the implementation, the less flexible it gets. It's probably a good idea to implement a basic input strip, then take the shell as a generic module and write a tutorial on how to build an input strip.
 
 # Routing
-Key elements in digital mixers are patchbays and busses. All mixers have an input/output patchbay and different busses like aux, solo, main, matrix, "bus". Patches/busses should be as generic as possible so that users can build any kind of mixer they want.
+Key elements in digital mixers are patchbays and busses. All mixers have input/output patchbays and different busses like aux, solo, main, matrix, "bus". Patches/busses should be as generic as possible so that users can build any kind of mixer they want.
 
 ## Patchbay
 - one2one
