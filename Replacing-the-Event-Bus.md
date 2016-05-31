@@ -11,7 +11,7 @@ To replace the event bus simply override it:
 
     window.intermix.eventBus = myEventBus;
 
-Mission accomplished! Intermix uses events of the form "\<address>, \<message>" so it should be compatible with most event dispatchers.
+Mission accomplished! Intermix uses events of the form "\<address>, \<message>" so it should be compatible with most event dispatchers. However there have to be some modifications to your event bus to work seamlessly with Intermix as discussed in the following example.
 
 ## Example
 Let's say we want to use a [Backbone](http://backbonejs.org/) dispatcher (which is nonsense but makes a good example):
