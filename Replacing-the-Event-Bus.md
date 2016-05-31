@@ -1,7 +1,7 @@
 # Draft
 This doesn't work until V0.4 or later!
 
-The EventBus is the place where it all comes together. Normally you don't have to bother about it because it 'automagically' connects everything right and just works. However, there could be situations where it makes sense it not use it. You probably want to deeply integrate intermix into your system that already uses an event system. Intermix makes it easy to do that in a few steps.
+The EventBus is the place where it all comes together. Normally you don't have to bother because it 'automagically' connects things and just works. However, there could be situations where it makes sense it not use it. You probably want to deeply integrate intermix into your system that already uses an event system. Intermix makes it easy to do that in a few steps.
 
 ## Warning
 The intermix EventBus is designed to be fast in the first place. In a realtime environment speed matters so make shure that your custom event system meets this demand.
