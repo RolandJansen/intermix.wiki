@@ -20,7 +20,7 @@ create a synthesizer to dive in deeper into intermix:
 
 ## Why Intermix?
 
-There are quite some Javascript audio libraries. Some tend to be all purpose tools, some have a clean focus like game development or audio playback. They all are doing a great job but none of them seem to be suitable for music production.
+There are quite some Javascript audio libraries. Some tend to be all purpose tools, some have a clean focus on game development or audio playback. They all are doing a great job but none of them seem to be suitable for music production.
 
 A music app needs rock-solid timing in the first place. Intermix is designed for just that. It has some other functions but sequencing is the superior goal of everything. So if you are interested in web development and music production, Intermix is for you.
 
