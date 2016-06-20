@@ -24,6 +24,3 @@ There are quite some Javascript audio libraries. Some tend to be all purpose too
 
 A music app needs rock-solid timing in the first place. Intermix is designed for just that. It has some other functions but sequencing is the superior goal of everything. So if you are interested in web development and music production, Intermix is for you.
 
-
-Intermix belongs to the 2nd category with reliable sequencing as the primary goal. It is probably the only library that 
-
