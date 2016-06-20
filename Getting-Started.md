@@ -14,3 +14,16 @@ create a synthesizer to dive in deeper into intermix:
 - Add the synth to the instrument relay and create handlers for note and volume
 - Create a custom event and handler for the cutoff
 - Add note, volume and cutoff events to the sequencer and play them
+
+
+# Getting Started
+
+## Why Intermix?
+
+There are quite some Javascript audio libraries, some tend to be all purpose tools, some have a clean focus like game development or audio playback. They all are doing a great job but none of them seem to be suitable for music production.
+
+A music app needs rock-solid timing in the first place. Intermix is designed for just that. It has some other functions but sequencing is the superior goal of everything. So if you are interested in web development and music production, Intermix is for you.
+
+
+Intermix belongs to the 2nd category with reliable sequencing as the primary goal. It is probably the only library that 
+
