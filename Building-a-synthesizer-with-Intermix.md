@@ -32,4 +32,33 @@ We can't create the oscillator and envelope yet because they will be dynamically
       };
     };
 
-Custom events should be defined with a name and an array with min/max/default values. 
+Custom events should be defined with a name and an array with min/max/default values. Furthermore we have to register our instrument to the event bus:
+
+    var BasicSynth = function() {
+      ...
+      this.uid = intermix.eventBus.addRelayEndpoint('instrument', this.events, this);
+    };
+
+This is probably the most important step because it makes the instrument accessible to other Intermix components. The function addRelayEndpoint takes three arguments:
+* The relay from which this component should be accessible (the instrument relay)
+* An array of custom events
+* The component itself
+
+It returns a unique identifier for this component. Here we store it in a property although we don't need it. It can become handy in more complex scenarios. Now we should define the filter behaviour and connect it to the audio output:
+
+    var BasicSynth = function() {
+      ...
+      this.initFilter();
+      this.connect();
+    };
+
+    BasicSynth.prototype.initFilter = function() {
+      this.filter.type = 'lowpass';
+      this.filter.Q.value = 15;
+      this.filter.frequency.value = 1000;
+    };
+
+    BasicSynth.prototype.connect = function() {
+      this.filter.connect(intermix.destination);
+    };
+
