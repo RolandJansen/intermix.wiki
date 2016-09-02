@@ -8,11 +8,28 @@ To keep things simple this synthesizer has just three components:
 
 The note (osc freq) and envelope parameters will be exposed to the Intermix event bus so that they can be controlled by other Intermix components such as the sequencer.
 
-First we need a constructor function that creates the filter and default values for the envelope. We can't create the oscillator and envelope yet because they will be dynamically created for each tone at runtime:
+First we need a constructor function that creates the filter and default values for the envelope:
 
     var BasicSynth = function() {
       this.filter = intermix.createBiquadFilter();
       this.attack = 0.1;   // 0.1 seconds
       this.decay = 0.1;    // 0.1 seconds
-    }
+    };
 
+We can't create the oscillator and envelope yet because they will be dynamically created for each tone at runtime. But we can define custom events and handlers:
+
+    var BasicSynth = function() {
+      ...
+      this.events = {
+        filterEnvAttack: [0, 0.2, 0.1],
+        filterEnvDecay: [0, 0.2, 0.1],
+      };
+  
+      this.handleEvents = {
+        note: this.handleNote,
+        filterEnvAttack: this.handleAttack,
+        filterEnvDecay: this.handleDecay
+      };
+    };
+
+Custom events should be defined with a name and an array with min/max/default values. 
