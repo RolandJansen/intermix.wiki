@@ -62,3 +62,12 @@ It returns a unique identifier for this component. Here we store it in a propert
       this.filter.connect(intermix.destination);
     };
 
+This makes the filter a lowpass filter, sets the quality to 15, the cutoff frequency to 1kHz and wires it to the soundcard output. Now we can build the envelope generator:
+
+    BasicSynth.prototype.startEnvelope = function(delay) {
+      var parameter = this.filter.frequency;
+      parameter.cancelScheduledValues(delay)
+      parameter.setValueAtTime(12000, delay);
+      parameter.linearRampToValueAtTime(22050, delay + this.attack);
+      parameter.linearRampToValueAtTime(1000, delay + this.decay);
+    };
