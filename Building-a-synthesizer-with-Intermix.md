@@ -16,7 +16,7 @@ First we need a constructor function that creates the filter and default values 
       this.decay = 0.1;    // 0.1 seconds envelope decay
     };
 
-Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the web-audio-api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. We can't create the oscillator and envelope yet because they will be dynamically created for each tone at runtime. So let's setup the filter:
+Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the web-audio-api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. Before we move on to the oscillator let's setup the filter:
 
     var BasicSynth = function() {
       ...
@@ -36,6 +36,15 @@ Technically, Intermix is just an extension to the [AudioContext](https://develop
 
 This makes the filter a lowpass filter, sets the quality to 15, the cutoff frequency to 1kHz and wires it to the soundcard output.
 
+The oscillator again comes from the web-audio-api. Like all tone generators of this api, an oscillator can produce just one tone and gets destroyed afterwards. This means we have to create and wire new oscillators for every single note that arrives. A good solution for this is a little oscillator factory:
+
+    BasicSynth.prototype.getOsc = function(freq) {
+      var osc = intermix.createOscillator();
+      osc.type = 'sawtooth';
+      osc.frequency.value = freq;
+      osc.connect(this.filter);
+      return osc;
+    };
 
 But we can define custom events and handlers:
 
