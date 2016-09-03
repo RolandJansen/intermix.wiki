@@ -8,15 +8,13 @@ To keep things simple this synthesizer has just three components:
 
 The note (osc freq) and envelope parameters will be exposed to the Intermix event bus so that they can be controlled by other Intermix components such as the sequencer.
 
-First we need a constructor function that creates the filter and default values for the envelope:
+We start with a constructor function that creates the filter:
 
     var BasicSynth = function() {
       this.filter = intermix.createBiquadFilter();
-      this.attack = 0.1;   // 0.1 seconds envelope attack
-      this.decay = 0.1;    // 0.1 seconds envelope decay
     };
 
-Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the Web Audio Api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. Before we move on to the oscillator let's setup the filter:
+Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the Web Audio API. This means we can use all properties and methods of this object within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured at will:
 
     var BasicSynth = function() {
       ...
@@ -36,7 +34,7 @@ Technically, Intermix is just an extension to the [AudioContext](https://develop
 
 This makes the filter a lowpass filter, sets the quality to 15, the cutoff frequency to 1kHz and wires it to the soundcard output.
 
-The oscillator also comes from the web-audio-api. Like all tone generators of this api, an oscillator can produce just one tone and gets destroyed afterwards. This means we have to create and wire new oscillators for every single note that arrives. A good solution for this is a little oscillator factory:
+The oscillator also comes from the Web Audio API. Like all tone generators of this API, an oscillator can produce just one tone and gets destroyed afterwards. This means we have to create and wire new oscillators for every single note that gets played. A good solution for this is a little oscillator factory:
 
     BasicSynth.prototype.getNewOsc = function(freq) {
       var osc = intermix.createOscillator();
@@ -48,7 +46,7 @@ The oscillator also comes from the web-audio-api. Like all tone generators of th
 
 Now we can call the _getNewOsc_ function with an audio frequency and we'll get a shiny new oscillator with a sawtooth waveform and its output connected to the filter.
 
-Now that we have the audio chain ready we can start to make noise:
+Now that the audio chain is ready we can start to make noise:
 
     BasicSynth.prototype.start = function(freq, duration) {
       var osc = this.getNewOsc(freq);
@@ -57,6 +55,26 @@ Now that we have the audio chain ready we can start to make noise:
     };
 
 The _start_ function takes two arguments: frequency in hertz and duration in seconds. An oscillator gets created, starts playing at the given frequency and stops if duration is expired. When the oscillator is stopped it will be deleted by the garbadge collection and the connection to the filter will be destroyed automatically.
+
+To play a note we can make an instance of BasicSynth and call start. E.g. if we want to play standard pitch A for one second we can do something like _synthInstance.start(440, 1)_. This would work but the output would sound boring and 'static'. To get a more dynamic sound we should have a simple envelope to modulate the cutoff frequency of the filter:
+
+    var BasicSynth = function() {
+      this.attack = 0.1;
+      this.decay = 0.1;
+      ...
+    };
+
+    BasicSynth.prototype.startEnvelope = function() {
+      var now = intermix.currentTime;
+      var parameter = this.filter.frequency;
+      parameter.cancelScheduledValues(now);
+      parameter.setValueAtTime(12000, now);
+      parameter.linearRampToValueAtTime(22050, now + this.attack);
+      parameter.linearRampToValueAtTime(1000, now + this.decay);
+    };
+
+If you are familiar with the web-audio-api you've probably seen something like this before. These are just a couple of scheduled value changes. First we have to cancel all scheduled frequency changes because value changes start at the end of the last scheduled change. We need to start it with a delay starting from current time so we have to delete these scheduled values.
+
 
 But we can define custom events and handlers:
 
@@ -98,4 +116,4 @@ It returns a unique identifier for this component. Here we store it in a propert
       parameter.linearRampToValueAtTime(1000, delay + this.decay);
     };
 
-If you are familiar with the web-audio-api you've probably seen something like this before. These are just a couple of scheduled value changes. First we have to cancel all scheduled frequency changes because value changes start at the end of the last scheduled change. We need to start it with a delay starting from current time so we have to delete these scheduled values. Next is to set a value as starting point of the envelope.
+ Next is to set a value as starting point of the envelope.
