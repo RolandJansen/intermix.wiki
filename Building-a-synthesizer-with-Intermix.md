@@ -68,7 +68,7 @@ To play a note we can make an instance of BasicSynth and call start. E.g. if we 
       freq.linearRampToValueAtTime(1000, now + decay);
     };
 
-If you are familiar with the web-audio-api you've probably seen something like this before. These are just a couple of scheduled value changes. First we have to cancel all scheduled frequency changes because value changes start at the end of the last scheduled change. We need to start it with a delay starting from current time so we have to delete these scheduled values.
+If you are familiar with the web-audio-api you've probably seen something like this: a couple of scheduled value changes. First we have to cancel all scheduled frequency changes because value changes start at the end of the last scheduled change. We need to start it with a delay starting from current time so we have to delete these scheduled values.
 
 
 But we can define custom events and handlers:
