@@ -71,3 +71,5 @@ This makes the filter a lowpass filter, sets the quality to 15, the cutoff frequ
       parameter.linearRampToValueAtTime(22050, delay + this.attack);
       parameter.linearRampToValueAtTime(1000, delay + this.decay);
     };
+
+If you are familiar with the web-audio-api you've probably seen something like this before. These are just a couple of scheduled value changes. First we have to cancel all scheduled frequency changes because value changes start at the end of the last scheduled change. We need to start it with a delay starting from current time so we have to delete these scheduled values. Next is to set a value as starting point of the envelope.
