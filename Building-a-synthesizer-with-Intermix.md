@@ -61,11 +61,11 @@ To play a note we can make an instance of BasicSynth and call start. E.g. if we 
     BasicSynth.prototype.startEnvelope = function() {
       var now = intermix.currentTime;
       var attack = 0.1, decay = 0.1;
-      var parameter = this.filter.frequency;
-      parameter.cancelScheduledValues(now);
-      parameter.setValueAtTime(12000, now);
-      parameter.linearRampToValueAtTime(22050, now + attack);
-      parameter.linearRampToValueAtTime(1000, now + decay);
+      var freq = this.filter.frequency;
+      freq.cancelScheduledValues(now);
+      freq.setValueAtTime(12000, now);
+      freq.linearRampToValueAtTime(22050, now + attack);
+      freq.linearRampToValueAtTime(1000, now + decay);
     };
 
 If you are familiar with the web-audio-api you've probably seen something like this before. These are just a couple of scheduled value changes. First we have to cancel all scheduled frequency changes because value changes start at the end of the last scheduled change. We need to start it with a delay starting from current time so we have to delete these scheduled values.
