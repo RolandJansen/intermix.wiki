@@ -16,7 +16,28 @@ First we need a constructor function that creates the filter and default values 
       this.decay = 0.1;    // 0.1 seconds envelope decay
     };
 
-Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the web-audio-api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. We can't create the oscillator and envelope yet because they will be dynamically created for each tone at runtime. But we can define custom events and handlers:
+Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the web-audio-api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. We can't create the oscillator and envelope yet because they will be dynamically created for each tone at runtime. So let's setup the filter:
+
+    var BasicSynth = function() {
+      ...
+      this.initFilter();
+      this.connect();
+    };
+
+    BasicSynth.prototype.initFilter = function() {
+      this.filter.type = 'lowpass';
+      this.filter.Q.value = 15;
+      this.filter.frequency.value = 1000;
+    };
+
+    BasicSynth.prototype.connect = function() {
+      this.filter.connect(intermix.destination);
+    };
+
+This makes the filter a lowpass filter, sets the quality to 15, the cutoff frequency to 1kHz and wires it to the soundcard output.
+
+
+But we can define custom events and handlers:
 
     var BasicSynth = function() {
       ...
@@ -46,23 +67,7 @@ This is probably the most important step because it makes the instrument accessi
 
 It returns a unique identifier for this component. Here we store it in a property although we don't need it. It can become handy in more complex scenarios. Now we should define the filter behaviour and connect it to the audio output:
 
-    var BasicSynth = function() {
-      ...
-      this.initFilter();
-      this.connect();
-    };
-
-    BasicSynth.prototype.initFilter = function() {
-      this.filter.type = 'lowpass';
-      this.filter.Q.value = 15;
-      this.filter.frequency.value = 1000;
-    };
-
-    BasicSynth.prototype.connect = function() {
-      this.filter.connect(intermix.destination);
-    };
-
-This makes the filter a lowpass filter, sets the quality to 15, the cutoff frequency to 1kHz and wires it to the soundcard output. Now we can build the envelope generator:
+ Now we can build the envelope generator:
 
     BasicSynth.prototype.startEnvelope = function(delay) {
       var parameter = this.filter.frequency;
