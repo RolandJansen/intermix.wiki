@@ -58,19 +58,14 @@ The _start_ function takes two arguments: frequency in hertz and duration in sec
 
 To play a note we can make an instance of BasicSynth and call start. E.g. if we want to play standard pitch A for one second we can do something like _synthInstance.start(440, 1)_. This would work but the output would sound boring and 'static'. To get a more dynamic sound we should have a simple envelope to modulate the cutoff frequency of the filter:
 
-    var BasicSynth = function() {
-      this.attack = 0.1;
-      this.decay = 0.1;
-      ...
-    };
-
     BasicSynth.prototype.startEnvelope = function() {
       var now = intermix.currentTime;
+      var attack = 0.1, decay = 0.1;
       var parameter = this.filter.frequency;
       parameter.cancelScheduledValues(now);
       parameter.setValueAtTime(12000, now);
-      parameter.linearRampToValueAtTime(22050, now + this.attack);
-      parameter.linearRampToValueAtTime(1000, now + this.decay);
+      parameter.linearRampToValueAtTime(22050, now + attack);
+      parameter.linearRampToValueAtTime(1000, now + decay);
     };
 
 If you are familiar with the web-audio-api you've probably seen something like this before. These are just a couple of scheduled value changes. First we have to cancel all scheduled frequency changes because value changes start at the end of the last scheduled change. We need to start it with a delay starting from current time so we have to delete these scheduled values.
