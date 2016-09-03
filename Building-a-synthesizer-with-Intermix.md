@@ -16,7 +16,7 @@ First we need a constructor function that creates the filter and default values 
       this.decay = 0.1;    // 0.1 seconds envelope decay
     };
 
-Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the web-audio-api. This means we can use all interfaces this api has to offer within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. We can't create the oscillator and envelope yet because they will be dynamically created for each tone at runtime. But we can define custom events and handlers:
+Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the web-audio-api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. We can't create the oscillator and envelope yet because they will be dynamically created for each tone at runtime. But we can define custom events and handlers:
 
     var BasicSynth = function() {
       ...
