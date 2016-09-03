@@ -1,4 +1,4 @@
-In this tutorial you'll learn how to create a basic synthesizer and control it with a sequencer and GUI controlls. You can see this in action by the BasicSynth demo on the homepage (which is still vaporware). You should have a basic knowledge about subtractive synthesis, especially [how filters and envelopes work](https://en.wikipedia.org/wiki/Synthesizer#Filter). 
+In this tutorial you'll learn how to create a basic synthesizer and control it with a sequencer and GUI controlls. You can see this in action by the BasicSynth demo on the homepage (which is still vaporware). You should have a basic knowledge about subtractive synthesis, especially [how filters and envelopes work](https://en.wikipedia.org/wiki/Synthesizer#Filter). Some basic knowledge of the [Web Audio Api](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) can be helpful but is not necessary.
 
 To keep things simple this synthesizer has just three components:
 
@@ -16,7 +16,7 @@ First we need a constructor function that creates the filter and default values 
       this.decay = 0.1;    // 0.1 seconds envelope decay
     };
 
-Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the web-audio-api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. Before we move on to the oscillator let's setup the filter:
+Technically, Intermix is just an extension to the [AudioContext](https://developer.mozilla.org/de/docs/Web/API/AudioContext) of the Web Audio Api. This means we can use all interfaces of this api within Intermix. The _createBiquadFilter_ function is one of them. It creates a bare filter that can be configured later. Before we move on to the oscillator let's setup the filter:
 
     var BasicSynth = function() {
       ...
@@ -36,15 +36,27 @@ Technically, Intermix is just an extension to the [AudioContext](https://develop
 
 This makes the filter a lowpass filter, sets the quality to 15, the cutoff frequency to 1kHz and wires it to the soundcard output.
 
-The oscillator again comes from the web-audio-api. Like all tone generators of this api, an oscillator can produce just one tone and gets destroyed afterwards. This means we have to create and wire new oscillators for every single note that arrives. A good solution for this is a little oscillator factory:
+The oscillator also comes from the web-audio-api. Like all tone generators of this api, an oscillator can produce just one tone and gets destroyed afterwards. This means we have to create and wire new oscillators for every single note that arrives. A good solution for this is a little oscillator factory:
 
-    BasicSynth.prototype.getOsc = function(freq) {
+    BasicSynth.prototype.getNewOsc = function(freq) {
       var osc = intermix.createOscillator();
       osc.type = 'sawtooth';
       osc.frequency.value = freq;
       osc.connect(this.filter);
       return osc;
     };
+
+Now we can call the _getNewOsc_ function with an audio frequency and we'll get a shiny new oscillator with a sawtooth waveform and its output connected to the filter.
+
+Now that we have the audio chain ready we can start to make noise:
+
+    BasicSynth.prototype.start = function(freq, duration) {
+      var osc = this.getNewOsc(freq);
+      osc.start();
+      osc.stop(duration);
+    };
+
+The _start_ function takes two arguments: frequency in hertz and duration in seconds. An oscillator gets created, starts playing at the given frequency and stops if duration is expired. When the oscillator is stopped it will be deleted by the garbadge collection and the connection to the filter will be destroyed automatically.
 
 But we can define custom events and handlers:
 
