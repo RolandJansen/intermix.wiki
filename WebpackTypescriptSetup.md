@@ -44,3 +44,16 @@ Now linting is enabled in `npm run build` and `npm run lint`. If you want to use
 
 * proxyquire (is there a better way to proxy imports in ts? There's [pq webpack](https://www.npmjs.com/package/proxyquire-webpack-alias) and [pq types](https://www.npmjs.com/package/@types/proxyquire))
 
+### Imported types for js APIs
+
+    >npm install --save-dev @type/webaudioapi
+
+### Merging output type definition files
+tsc generates with the "declarartion" flag type files for every input file but we want one single lib- and type-file. This can be archived with dts-bundle (npm). There's also a webpack wrapper:
+
+    npm install --save-dev dts-bundle
+    npm install --save-dev dts-bundle-webpack-wrapper
+
+The [npm page](https://www.npmjs.com/package/dts-bundle-webpack-wrapper) is a good source of information. I added `"declarationDir"` to `tsconfig.json`. In `webpack.config.js` I added an ignore-rule for *.d.ts files (optional, should not be needed) and a plugin-section for the wrapper.
+
+
