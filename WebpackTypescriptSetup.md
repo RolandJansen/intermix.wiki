@@ -22,6 +22,8 @@ Added new configs. Options are straight forward (read [this](https://webpack.js.
 * tsconfig.json
 * webpack.config.js
 
+Added `declaration` flag to `tsconfig.json` so the compiler will generate typedefs.
+
 [Here](https://www.typescriptlang.org/docs/handbook/compiler-options.html) is a complete list of TypeScript compiler options.
 
 Webpack ist very comprehensive. Here's a link to the [official guides](https://webpack.js.org/guides).
