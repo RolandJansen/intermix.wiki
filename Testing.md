@@ -6,7 +6,7 @@ While changing to typescript, redux and webcomponents the requirements for the t
 
 * test typescript and javascript code
 * integrate well with the redux architecture
-* integrate with different environments (unit/end2end, console, is, etc)
+* integrate with different settings and environments (unit/end2end, console, is, etc)
 * have a powerful mocking system to inject fake dependencies (like proxiquire but easier)
 
 I chose jest because it meets all of these requirements. It is based on jasmine so migrating old tests shouldn't be too hard.
