@@ -10,13 +10,25 @@ While changing to typescript, redux and webcomponents the requirements for the t
 * powerful mocking system to inject fake dependencies (like proxiquire but easier)
 * easy setup, no complicated configs 
 
-I chose jest because it meets all of these requirements. It is based on jasmine so migrating old tests shouldn't be too hard. It's a good idea to also install jest globally to have access to console commands:
+I chose jest because it meets all of these requirements. It is based on jasmine so migrating old tests shouldn't be too hard. 
+
+#### Install
+
+There's a npm package called ts-jest that does nearly all of the configuration. I added a "jest" section in package.json that is just a copy/paste from the ts-jest README. It's a good idea to also install jest globally to have access to console commands:
 
     >npm install -g jest ts-jest @types/jest
 
 but you don't really need it. You can start the test runner by typing `npm test`.
 
-#### Install
+There was a bug which caused the test-run to fail with the following message:
+
+     SecurityError: localStorage is not available for opaque origins
+
+The solution was to add "testURL" parameter to the jest-config in package.json:
+
+    "testURL": "http://localhost/"
+
+By default, testURL points to "about:blank" which causes errors when trying to access localStorage which is needed by jsdom (somehow). I don't know the exact reason for this but any valid url fixes it.
  
 
 ### legacy
