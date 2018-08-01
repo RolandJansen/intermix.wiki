@@ -28,7 +28,7 @@ The solution was to add "testURL" parameter to the jest-config in package.json:
 
     "testURL": "http://localhost/"
 
-By default, testURL points to "about:blank" which causes errors when trying to access localStorage which is needed by jsdom (somehow). I don't know the exact reason for this but any valid url fixes it.
+By default, testURL points to "about:blank" which causes errors when trying to access localStorage (which seems to be neede for some jsdom operations (somehow)). I don't know the exact reason for this but any valid url fixes it.
  
 
 ### legacy
