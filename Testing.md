@@ -2,14 +2,19 @@
 
 ### Intermix rewrite / new architecture
 
-While changing to typescript, redux and webcomponents the requirements for the testing framework have changed. The new framework should
+While changing to typescript, redux and webcomponents the requirements for the testing framework have changed:
 
 * test typescript and javascript code
 * integrate well with the redux architecture
 * integrate with different settings and environments (unit/end2end, console, is, etc)
-* have a powerful mocking system to inject fake dependencies (like proxiquire but easier)
+* powerful mocking system to inject fake dependencies (like proxiquire but easier)
+* easy setup, no complicated configs 
 
-I chose jest because it meets all of these requirements. It is based on jasmine so migrating old tests shouldn't be too hard.
+I chose jest because it meets all of these requirements. It is based on jasmine so migrating old tests shouldn't be too hard. It's a good idea to also install jest globally to have access to console commands:
+
+    >npm install -g jest ts-jest @types/jest
+
+but you don't really need it. You can start the test runner by typing `npm test`.
 
 #### Install
  
