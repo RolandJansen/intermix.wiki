@@ -1,5 +1,21 @@
 ## Unit Tests
 
+### Intermix rewrite / new architecture
+
+While changing to typescript, redux and webcomponents the requirements for the testing framework have changed. The new framework should
+
+* test typescript and javascript code
+* integrate well with the redux architecture
+* integrate with different environments (unit/end2end, console, is, etc)
+* have a powerful mocking system to inject fake dependencies (like proxiquire but easier)
+
+I chose jest because it meets all of these requirements. It is based on jasmine so migrating old tests shouldn't be too hard.
+
+#### Install
+ 
+
+### legacy
+
 intermix.js uses [jasmine v2.4](http://jasmine.github.io/2.4/introduction.html). Tests are written against a mocked web-audio-api. These mocks are provided by the [web-audio-test-api](https://github.com/mohayonao/web-audio-test-api) library. In order to get them injected into the modules under test, require statements should be mocked as well (we want the mocked AudioContext, not the real one provided by the core module).
 
 This implies various problems because the mocked require statements should work on node _and_ in the browser with karma. Fortunately these problems are solved by a library called [proxyquire-universal](https://github.com/bendrucker/proxyquire-universal) which itself uses [proxyquire](https://github.com/thlorenz/proxyquire) and [proxyquireify](https://github.com/thlorenz/proxyquireify).
