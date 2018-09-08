@@ -12,7 +12,7 @@ Honestly I didn't get it but I tried out a few things and it all failed:
 A jsdom fork that should be able to mount web components. The components were there but the internal logic was not. I don't know if I missed something (there's no documentation) but it didn't work.
 
 ## skatejs/ssr
-This looked like exactly what I wanted since it is basically a replacement for jsdom that's suited for wc. However are two drawbacks:
+This looked like exactly what I wanted since it is basically a replacement for jsdom that's suited for wc. However there are two drawbacks:
 
 1. Newly created dom elements like `shadowRoot` lack some functions that are normally there (like `getElementById`). It's not a showstopper but can be frustrating. You can get around it like this:
 
