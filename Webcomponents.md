@@ -9,7 +9,7 @@ By the time of writing (9/9/18), there seems to be no way of testing intermix we
 Honestly, I didn't get it but I tried out a few things and it all failed:
 
 ## jsdom-wc
-A jsdom fork that should be able to mount web components. The components were there but the internal logic was not. I don't know if I missed something (the project has absolutely no documentation) but it didn't work.
+A jsdom fork that should be able to mount web components. The components were there but the internal logic was not. I don't know if I missed something (there's a gist but no documentation) but it didn't work.
 
 ## skatejs/ssr
 This looked like exactly what I wanted since it is basically a replacement for jsdom that's suited for wc. However I found two major problems:
