@@ -6,13 +6,13 @@ By the time of writing (9/9/18), there seems to be no way of testing intermix we
 >
 >This makes it basically impossible to implement a per-window custom elements registry, because the HTMLElement >constructor is shared between all windows. So when you do the super() call in your custom element constructor, the >now-running HTMLElement constructor doesn't know what window to look things up in. This sucks.
 
-Honestly, I didn't get it but I tried out a few things and it all failed:
+Honestly I didn't get it but I tried out a few things and it all failed:
 
 ## jsdom-wc
 A jsdom fork that should be able to mount web components. The components were there but the internal logic was not. I don't know if I missed something (there's a gist but no documentation) but it didn't work.
 
 ## skatejs/ssr
-This looked like exactly what I wanted since it is basically a replacement for jsdom that's suited for wc. However I found two major problems:
+This looked like exactly what I wanted since it is basically a replacement for jsdom that's suited for wc. However are two drawbacks:
 
 1. Newly created dom elements like `shadowRoot` lack some functions that are normally there (like `getElementById`). It's not a showstopper but a source of frustration. You can get around it like this:
 
