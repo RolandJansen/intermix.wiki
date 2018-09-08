@@ -14,7 +14,7 @@ A jsdom fork that should be able to mount web components. The components were th
 ## skatejs/ssr
 This looked like exactly what I wanted since it is basically a replacement for jsdom that's suited for wc. However I found two major problems:
 
-1. Newly created dom elements (like shadowRoot) lack some functions that are normally there (like `getElementById`). It's not a showstopper but a source of frustration. You can get around it like this:
+1. Newly created dom elements like `shadowRoot` lack some functions that are normally there (like `getElementById`). It's not a showstopper but a source of frustration. You can get around it like this:
 
                 const createElOld = document.createElement.bind({});
                 document.createElement = function(elName) {
