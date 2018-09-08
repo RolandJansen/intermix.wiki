@@ -1,6 +1,6 @@
 # Testing
 
-By the time of writing this (9/9/18), there seems to be no way of testing intermix web components on the server. Jest uses jsdom as its default dom mock. Developer Domenic Denicola explains the problem ([whole discussion](https://github.com/jsdom/jsdom/issues/1030)):
+By the time of writing (9/9/18), there seems to be no way of testing intermix web components on the server. Jest uses jsdom as its default dom mock. Developer Domenic Denicola explains the problem ([whole discussion](https://github.com/jsdom/jsdom/issues/1030)):
 
 > The fundamental obstacle is that jsdom shares constructors and their prototypes.
 >
