@@ -26,4 +26,4 @@ This looked like exactly what I wanted since it is basically a replacement for j
 2. Elements that are created from text within `innerHTML` are parsed by a library called _parse5_. It normally works as expected but it seems to fail on HTML templates (attributes are gone after parsing). I use templates for the component markup (`template.innerHTML`) because it is more efficient than using `shadowDom.innerHTML`. Long story short: intermix components can't be rendered with skatejs/ssr.
 
 ## document-register-element
-No results. Tried different things but no impact to the environment. Even more strange: `package.json` says that it's installed while I can't find it in the `node-modules` folder (I did `npm install` it). Loading via require doesn't throw but it returns `undefined`, wtf?.
+No results. Tried different things but no impact on the environment. Even more strange: `package.json` says that it's installed while I can't find it in the `node-modules` folder (I did `npm install` it). Loading via require doesn't throw but it returns `undefined`, wtf?.
