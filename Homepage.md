@@ -30,6 +30,27 @@ The process is described in detailed on the Jekyll website. Later I found out th
 
 However, the outcome is nearly the same (gem installs Jekyll version 4.0.0 and choco has 3.8.5 in stock).
 
+# Content
+
+## TypeDoc
+
+Typedoc generates API documentation in various formats:
+
+* An HTML website
+* Markdown (with "typedoc-plugin-markdown")
+* json
+
+HTML could be used in an iframe but it would be hard to make it look like all of a piece. It doesn't integrate with Jekyll at all. Markdown doesn't work because we would have to add "Front Matter" to all files and the styling is very limited. The only good solution is to use custom templates and fill them with data from json.
+
+In ``node_modules`` there's a module ``typedoc-default-theme`` which is a good source of inspiration.
+
+## Github Wiki
+
+You can extend a wiki-page url with ".md" and you get an url with the raw md data. Then you can download this with curl:
+
+    curl https://raw.githubusercontent.com/wiki/RolandJansen/intermix.js/Getting-Started.md --output getting-started.md
+
+Not shure how to put this together. It's late, I'm tired...
 
 # Interesting Links
 
