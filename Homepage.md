@@ -24,7 +24,7 @@ Again on an admin console
     >gem install jekyll bundler
     >jekyll -v  #should output "jekyll <version>"
 
-The process is described in detailed on the Jekyll website. Later I found out that there's an even easier way to do the install:
+The process is described in detailed on the Jekyll website. Later I found out that there's an even easier way to do this:
 
     >choco install jekyll  #installs ruby, jekyll and all
 
@@ -36,7 +36,7 @@ However, the outcome is nearly the same (gem installs Jekyll version 4.0.0 and c
 
 Typedoc generates API documentation in various formats:
 
-* An HTML website
+* HTML
 * Markdown (with "typedoc-plugin-markdown")
 * json
 
