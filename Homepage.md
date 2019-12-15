@@ -13,7 +13,7 @@ Jekyll is written in [Ruby](https://www.ruby-lang.org/en/) so we have to install
     >choco install ruby
     >choco install ruby2.devkit
 
-After the installation I run ``ridk`` which is needed to install gems with native extensions. Without the package manager this would probably have been done by the installer wizard. This installs mingw and several other tools.
+After the installation I run ``ridk`` which is needed to install gems with native extensions. Without the package manager this would probably have been done by the installer wizard. This installs [MinGW](http://www.mingw.org/) and some other tools.
 
     >ridk install
 
