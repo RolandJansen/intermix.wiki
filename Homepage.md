@@ -29,3 +29,11 @@ The process is described in detailed on the Jekyll website. Later I found out th
     >choco install jekyll  #installs ruby, jekyll and all
 
 However, the outcome is nearly the same (gem installs Jekyll version 4.0.0 and choco has 3.8.5 in stock).
+
+
+# Interesting Links
+
+* [Next.js - static sides with react](https://nextjs.org/)
+* [AMP - Advanced Mobile Pages (or sth.)](https://amp.dev/)
+* [E-Commerce Tutorial](https://snipcart.com/blog/jekyll-ecommerce-tutorial)
+* [Another E-Commerce Tutorial (not needed for intermix but interesting)](https://snipcart.com/blog/jekyll-ecommerce-tutorial)
