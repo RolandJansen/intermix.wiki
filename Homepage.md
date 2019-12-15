@@ -4,7 +4,7 @@ I use [Jekill](https://jekyllrb.com) to generate the intermix homepage from diff
 
 # Installation
 
-I did this on a Windows10 machine so ruby must be installed first. There are several way to do the installation, e.g. with the installer wizard, in a cygwin bash or (what I did) with a package manager. The whole process is described in detailed on the Jekyll website.
+I did this on a Windows10 machine so ruby must be installed first. There are several way to do the installation, e.g. with the installer wizard, in a cygwin bash or (what I did) with a package manager.
 
 ## Ruby Install
 
@@ -24,7 +24,7 @@ This is an one-liner on an admin console.
     >gem install jekyll bundler
     >jekyll -v  #should output "jekyll <version>"
 
-Later I found out that there's an even more easy way to do the install:
+The process is described in detailed on the Jekyll website. Later I found out that there's an even easier way to do the install:
 
     >choco install jekyll
 
