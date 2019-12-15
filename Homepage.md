@@ -26,6 +26,6 @@ Again on an admin console
 
 The process is described in detailed on the Jekyll website. Later I found out that there's an even easier way to do the install:
 
-    >choco install jekyll
+    >choco install jekyll  #installs ruby, jekyll and all
 
 However, the outcome is nearly the same (gem installs Jekyll version 4.0.0 and choco has 3.8.5 in stock).
