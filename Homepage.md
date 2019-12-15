@@ -19,7 +19,7 @@ After the installation I ran ``ridk`` which is needed to install gems with nativ
 
 ## Jekyll Install
 
-This is a one-liner on an admin console.
+Again on an admin console
 
     >gem install jekyll bundler
     >jekyll -v  #should output "jekyll <version>"
