@@ -4,22 +4,22 @@ I use [Jekill](https://jekyllrb.com) to generate the intermix homepage from diff
 
 # Installation
 
-I did this on a Windows10 machine so ruby must be installed first. There are several way to do the installation, e.g. with the installer wizard, in a cygwin bash or (what I did) with a package manager.
+I did this on a Windows10 machine so [Ruby](https://www.ruby-lang.org/en/) has to be installed first. There are several ways to do this, e.g. with the installer wizard, in a cygwin bash or with a package manager.
 
 ## Ruby Install
 
-Jekyll is written in [Ruby](https://www.ruby-lang.org/en/) so we have to install it first. I use [Chocolatey](https://chocolatey.org/) as package manager, so I just did (on an admin console)
+I use [Chocolatey](https://chocolatey.org/) as package manager, so I just did (on an admin console)
 
     >choco install ruby
     >choco install ruby2.devkit
 
-After the installation I run ``ridk`` which is needed to install gems with native extensions. Without the package manager this would probably have been done by the installer wizard. This installs [MinGW](http://www.mingw.org/) and some other tools.
+After the installation I ran ``ridk`` which is needed to install gems with native extensions. Without the package manager this would have probably been done by the installer wizard. It installs [MinGW](http://www.mingw.org/) and some other tools.
 
     >ridk install
 
 ## Jekyll Install
 
-This is an one-liner on an admin console.
+This is a one-liner on an admin console.
 
     >gem install jekyll bundler
     >jekyll -v  #should output "jekyll <version>"
@@ -28,5 +28,4 @@ The process is described in detailed on the Jekyll website. Later I found out th
 
     >choco install jekyll
 
-However, the outcome is the same.
-
+However, the outcome is nearly the same (gem installs Jekyll version 4.0.0 and choco has 3.8.5 in stock).
