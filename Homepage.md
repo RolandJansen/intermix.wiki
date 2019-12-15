@@ -8,7 +8,7 @@ I did this on a Windows10 machine so [Ruby](https://www.ruby-lang.org/en/) has t
 
 ## Ruby Install
 
-I use [Chocolatey](https://chocolatey.org/) as package manager, so I just did (on an admin console)
+I use the [Chocolatey](https://chocolatey.org/) package manager, so I just did (on an admin console)
 
     >choco install ruby
     >choco install ruby2.devkit
