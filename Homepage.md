@@ -52,6 +52,38 @@ You can extend a wiki-page url with ".md" and you get an url with the raw md dat
 
 Not shure how to put this together. It's late, I'm tired...
 
+# Deploying the "out" folder to Github Pages
+
+As [described here](https://gist.github.com/cobyism/4730490) you can use a subfolder of a branch as a source for Github pages with the help of `git subtree`.
+
+## Known Problems
+
+I experienced the following error:
+```
+ ! [rejected]        401b90b9f9a03223540a5425fb64880039a04c07 -> gh-pages (non-fast-forward)
+error: failed to push some refs to 'https://RolandJansen@github.com/RolandJansen/intermix.js.git'
+hint: Updates were rejected because a pushed branch tip is behind its remote
+hint: counterpart. Check out this branch and integrate the remote changes
+hint: (e.g. 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
+
+I'm not shure but I think the reason is, but I found [this answer](https://stackoverflow.com/questions/13756055/git-subtree-subtree-up-to-date-but-cant-push) that worked for me:
+
+First I did a subtree split which gave me a hash:
+
+```
+λ git subtree split --prefix out gh-pages
+19296259abe7431679d19fc26a371ed8cd5fc730
+```
+
+Then I used that hash in the push command:
+
+```
+λ git push origin 19296259abe7431679d19fc26a371ed8cd5fc730:gh-pages --force
+```
+
+
 # Interesting Links
 
 * [Next.js - static sides with react](https://nextjs.org/)
