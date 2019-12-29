@@ -54,7 +54,7 @@ Not shure how to put this together. It's late, I'm tired...
 
 # Deploying the "out" folder to Github Pages
 
-As [described here](https://gist.github.com/cobyism/4730490) you can use a subfolder of a branch as a source for Github pages with the help of `git subtree`.
+The [general approach](https://github.com/zeit/next.js/wiki/Deploying-a-Next.js-app-into-GitHub-Pages) is to simply add a `.nojekyll` file and keep track of the link urls. As [described here](https://gist.github.com/cobyism/4730490) you can use a subfolder of a branch as a source for Github pages with the help of `git subtree`.
 
 ## Known Problems
 
