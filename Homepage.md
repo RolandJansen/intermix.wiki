@@ -44,6 +44,10 @@ HTML could be used in an iframe but it would be hard to make it look like all of
 
 In ``node_modules`` there's a module ``typedoc-default-theme`` which is a good source of inspiration.
 
+The json file is generated in the `data` folder of the master branch. To get the api data into the homepage branch we use `git subtree`. First we have to add the subtree to the branch:
+
+    
+
 ## Github Wiki
 
 You can extend a wiki-page url with ".md" and you get an url with the raw md data. Then you can download this with curl:
