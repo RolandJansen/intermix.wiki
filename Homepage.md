@@ -44,9 +44,12 @@ HTML could be used in an iframe but it would be hard to make it look like all of
 
 In ``node_modules`` there's a module ``typedoc-default-theme`` which is a good source of inspiration.
 
-The json file is generated in the `data` folder of the master branch. To get the api data into the homepage branch we use `git subtree`. First we have to add the subtree to the branch:
+The json file is generated in the `data` folder of the master branch. To get the api data into the homepage branch we use `git subtree`. First we have to add the subtree to the branch [as described here](https://gist.github.com/cobyism/4730490):
 
-    
+   >git checkout master  # just in case we are not on the master branch
+   >git subtree split --prefix data -b homepage  # create a local gh-pages branch containing the splitted output folder
+    >git push -f origin homepage:homepage  # force the push of the gh-pages branch to the remote gh-pages branch at origin
+    >git branch -D gh-pages  # delete the local homepage branch
 
 ## Github Wiki
 
