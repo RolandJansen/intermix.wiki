@@ -15,7 +15,7 @@ Intermix distinguishes between integer and float numbers while javascript only k
 
 ## Action Definitions
 
-There are only a few predefined actions in intermix so every plugin has to define its own ones. To archive this, intermix has to know about these types so it expects the plugin to have a property of name "actionDefs" that holds an array of action definitions.
+There are only a few predefined actions in intermix so every plugin has to define its own ones. To archive this, intermix has to know about these types. It expects the plugin to have a property of name "actionDefs" that holds an array of action definitions.
 
 An action definition is a plain object:
 ```
