@@ -13,7 +13,7 @@ The _address_ of an action is an OSC address string (more on that later) and the
 
 ## Action Definitions ##
 
-There are only a few predefined actions in intermix so every plugin has to define their own ones. To archive this, intermix has to know about these types so it expects the plugin to have a property of name "actionDefs" that holds an array of action definitions.
+There are only a few predefined actions in intermix so every plugin has to define its own ones. To archive this, intermix has to know about these types so it expects the plugin to have a property of name "actionDefs" that holds an array of action definitions.
 
 An action definition is a plain object:
 ```
