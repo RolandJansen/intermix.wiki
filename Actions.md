@@ -65,6 +65,6 @@ Range can be specified for integer and float values as an array with two numbers
 
 ### description (optional)
 
-Describe the action in your own words.
+Describe the action in your own words. Since and actionDef can be easily parsed, this can be used to generate documentation.
 
 ## Examples
