@@ -20,8 +20,8 @@ However, that's not enough for complex operation like program change or channel 
 
 Ideas for preset messages:
 
-    .../plugin/instrument/preset/changeTo,i
-    .../plugin/instrument/preset/saveTo,i
+    .../plugin/instrument/preset/change,i
+    .../plugin/instrument/preset/save,i
 
 These commands should be sent by the preset UI. `saveTo` should not automatically change the preset. So `saveTo` should normally be sent in sequence (1st saveTo, then changeTo).
 
