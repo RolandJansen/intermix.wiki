@@ -31,7 +31,7 @@ interface IActionDef {
 
 ### address
 
-This is an OSC address pattern of the form "/a/b/c". In the OSC terminology an address is built out of a method and containers. It begins with the "/" character followed by 0 or more containers and a method. Conainers and methods are also divided by "/". In the example above, _a_ and _b_ are containers and _c_ is the method.
+This is an OSC address pattern of the form "/a/b/c". In the OSC terminology an address is built out of a method and containers. It begins with the "/" character followed by 0 or more containers and a method. Conainers and method are also divided by "/". In the example above, _a_ and _b_ are containers and _c_ is the method.
 
 In an intermix action, all information except for the value itself is encoded in the address pattern:
 
