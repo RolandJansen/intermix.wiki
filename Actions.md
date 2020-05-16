@@ -1,3 +1,5 @@
+## Basics ##
+
 All intermix components communicate through actions. An action is an amalgam of a [Redux action](https://redux.js.org/basics/actions) and an [OSC](http://opensoundcontrol.org/spec-1_0) message:
 
 ```
@@ -8,6 +10,8 @@ interface IAction {
 ```
 
 The _address_ of an action is an OSC address string (more on that later) and the _payload_ can be any value of type _number_ or _string_ or an array with a combination of the former types.
+
+## Action Definitions ##
 
 There are only a few predefined actions in intermix so every plugin has to define their own ones. To archive this, intermix has to know about these types so it expects the plugin to have a property of name "actionDefs" that holds an array of action definitions.
 
