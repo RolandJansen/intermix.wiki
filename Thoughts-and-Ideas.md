@@ -22,8 +22,9 @@ Ideas for preset messages:
 
     .../plugin/instrument/preset/changeTo,i
     .../plugin/instrument/preset/saveTo,i
+    .../plugin/instrument/preset/export,i
 
-These two commands should be sent by the preset UI. _saveTo_ should not automatically change the preset. So these two commands should normally be sent in sequence (1st saveTo, then changeTo).
+These commands should be sent by the preset UI. `saveTo` should not automatically change the preset. So `saveTo` should normally be sent in sequence (1st saveTo, then changeTo).
 
 preset state:
 ```
