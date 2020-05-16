@@ -55,7 +55,7 @@ If you combine these types, the payload has to be an array with the length of th
 
 ## value (optional)
 
-You can specify a default value which is especially useful to preconfigure the plugin. If no value is given, intermix uses initial values of 0 or "" (empty string).
+You can specify a default value which is especially useful to preconfigure the plugin. If no value is given, intermix uses an initial value of 0 or "" (empty string).
 
 ## range (optional)
 
