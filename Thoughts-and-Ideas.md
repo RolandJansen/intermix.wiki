@@ -6,7 +6,7 @@ I just read the [DSSI RFC](http://dssi.sourceforge.net/RFC.html) and there are s
 * Something like program change (there is no preset mgmt at the moment in intermix)
 * "A synth user interface is an executable program, not a part of the plugin or a separate shared object. A host may elect to start or stop the UI for a plugin at any time, starting and terminating the executable at will." - you can't do this 1:1 in a browser but the idea should be clear: synth and UI are two seperate things.
 
-I also read an interesting paper about a midi-like osc protocol called [SonOSCCopy](https://github.com/fabb/SynOSCopy/wiki).
+I also read an interesting paper about a midi-like osc protocol called [SynOSCCopy](https://github.com/fabb/SynOSCopy/wiki).
 
 ***
 
