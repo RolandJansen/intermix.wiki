@@ -61,7 +61,7 @@ You can specify a default value which is useful to preconfigure the plugin. If n
 
 ### range (optional)
 
-Range can be specified for integer and float values as an array with two numbers. If it is used for a string or array, range will be ignored. Floats have a default range of ```[0, 1]``` which should be useful in most scenarios so range will normally be used with integers.
+Range can be specified for integer and float values as an array with two numbers. If it is used for a string or array, range will be ignored. Floats have a default range of ```[0, 1]``` which should be useful in most scenarios so _range_ will normally be used with integers.
 
 ### description (optional)
 
