@@ -9,7 +9,9 @@ interface IAction {
 }
 ```
 
-The _address_ of an action is an OSC address string (more on that later). The _payload_ can be any value of type _number_ or _string_ or an array with a combination of the former types. Intermix distinguishes between integer and float numbers while javascript only knows the data type number (which is always a 64bit float). The OSC type _blob_ is not supported.
+The _address_ of an action is an OSC address string (more on that later). The _payload_ can be any value of type _number_ or _string_ or an array with a combination of the former types.
+
+Intermix distinguishes between integer and float numbers while javascript only knows the data type number (which is always a 64bit float). The OSC type _blob_ is not supported.
 
 ## Action Definitions
 
