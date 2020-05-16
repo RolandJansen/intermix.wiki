@@ -16,6 +16,8 @@ Currently there is just one type of auto-generated reducer that saves a value to
 
 However, that's not enough for complex operation like program change or channel select. There should be different types of reducers, predefined for different plugin types (or other objects).
 
+***
+
 Ideas for preset messages:
 
     .../plugin/instrument/preset/changeTo,i
