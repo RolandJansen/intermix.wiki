@@ -51,7 +51,7 @@ The data type of the of the payload of the action. Intermix knows 3 types:
 
 If you combine these types, the payload has to be an array with the length of the valueType string and its types in the exact same order:
 
-    "iifs" -> [23, 42, 5.23, "hello"]
+    valueType: ["i", "i", "f", "s"] -> value: [23, 42, 5.23, "hello"]
 
 ### value (optional)
 
