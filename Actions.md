@@ -59,7 +59,7 @@ You can specify a default value which is especially useful to preconfigure the p
 
 ## range (optional)
 
-Range can be specified for integer- and float-values. If it is used for a string or array, range will be ignored. Float values have a default range of [0; 1] which should be useful for most scenarios so range will normally be used with integers.
+Range can be specified for integer- and float-values. If it is used for a string or array, range will be ignored. Float values have a default range of [0; 1] which should be useful in most scenarios so range will normally be used with integers.
 
 ## description (optional)
 
