@@ -51,7 +51,7 @@ The data type of the payload of the action. Intermix knows 3 types:
 * Float (f)
 * String (s)
 
-If you combine these types, the payload has to be an array with the length of the valueType. Its types must be used in the exact same order:
+If you combine these types, the payload has to be an array with the length of the valueType. The types must be used in the exact same order:
 
     valueType: ["i", "i", "f", "s"] -> value: [23, 42, 5.23, "hello"]
 
