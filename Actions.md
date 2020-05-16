@@ -55,11 +55,11 @@ If you combine these types, the payload has to be an array with the length of th
 
 ## value (optional)
 
-You can specify a default value which is especially useful to preconfigure a plugin. If no value is given, intermix uses initial values of 0 or "" (empty string).
+You can specify a default value which is especially useful to preconfigure the plugin. If no value is given, intermix uses initial values of 0 or "" (empty string).
 
 ## range (optional)
 
-Range can be specified for integer- and float-values. If it is used for a string or array value, range will be ignored. Float values have a default range of [0; 1] which should be useful for most scenarios so range will normally be used with integers.
+Range can be specified for integer- and float-values. If it is used for a string or array, range will be ignored. Float values have a default range of [0; 1] which should be useful for most scenarios so range will normally be used with integers.
 
 ## description (optional)
 
