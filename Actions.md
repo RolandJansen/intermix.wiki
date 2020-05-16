@@ -21,9 +21,9 @@ interface IActionDef {
     address: string,
     valueName: string,
     valueType: ("i"|"f"|"s")[],
-    value: number | string | (number|string)[]
+    value?: number | string | (number|string)[]
     range?: [number, number]
-    description: string,    
+    description?: string,    
 }
 ```
 
@@ -53,3 +53,14 @@ If you combine these types, the payload has to be an array with the length of th
 
     "iifs" -> [23, 42, 5.23, "hello"]
 
+## value (optional)
+
+You can specify a default value which is especially useful to preconfigure a plugin. If no value is given, intermix uses initial values of 0 or "" (empty string).
+
+## range (optional)
+
+Range can be specified for integer- and float-values. If it is used for a string or array value, range will be ignored. Float values have a default range of [0; 1] which should be useful for most scenarios so range will normally be used with integers.
+
+## description (optional)
+
+Describe the action in your own words.
