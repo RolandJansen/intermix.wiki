@@ -41,7 +41,7 @@ here, the first container "intermix" defines the namespace or the receiver syste
 
 ### valueName
 
-The name of the property that will be altered by the action. In case of controller values, it is normally a good idea to give the same name to the method and the property that will be altered. In the address above the action goes to a method called "frequency" so we would choose a valueName of "frequency", too.
+The name of the property that will be altered by the action. In case of controller values, it is normally a good idea to give the same name to the method and to the property that will be altered. In the address above the action goes to a method called "frequency" so we would choose this as the valueName, too.
 
 ### valueType
 
@@ -51,7 +51,7 @@ The data type of the payload of the action. Intermix knows 3 types:
 * Float (f)
 * String (s)
 
-If you combine these types, the payload has to be an array with the length of the valueType and its types in the exact same order:
+If you combine these types, the payload has to be an array with the length of the valueType. Its types must be used in the exact same order:
 
     valueType: ["i", "i", "f", "s"] -> value: [23, 42, 5.23, "hello"]
 
