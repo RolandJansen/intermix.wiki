@@ -43,7 +43,7 @@ The name of the property that will be altered by the action. In case of control-
 
 ### valueType
 
-The data type of the of the payload of the action. Intermix knows 3 types:
+The data type of the payload of the action. Intermix knows 3 types:
 
 * Integer (i)
 * Float (f)
