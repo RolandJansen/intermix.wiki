@@ -9,7 +9,7 @@ interface IAction {
 }
 ```
 
-The _address_ of an action is an OSC address string (more on that later) and the _payload_ can be any value of type _number_ or _string_ or an array with a combination of the former types.
+The _address_ of an action is an OSC address string (more on that later) and the _payload_ can be any value of type _number_ or _string_ or an array with a combination of the former types. The OSC type _blob_ is not supported.
 
 ## Action Definitions ##
 
