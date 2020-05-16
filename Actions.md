@@ -65,6 +65,6 @@ Range can be specified for integer and float values as an array with two numbers
 
 ### description (optional)
 
-Describe the action in your own words. Since an actionDef can be easily parsed, a description can be useful to generate documentation for a plugin.
+Describe the action in your own words. Since an actionDef can be easily parsed, a description can be useful to auto-generate documentation.
 
 ## Examples
