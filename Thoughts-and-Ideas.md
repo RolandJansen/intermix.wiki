@@ -25,6 +25,8 @@ Ideas for preset messages:
 
 These commands should be sent by the preset UI. `save` should not automatically change the preset. So `save` should normally be sent in sequence (1st save, then change).
 
+One case where you won't change preset after saving is when a plugin is instanciated and saves its default presets to the state object. Don't know if this is the right way to handle this as it may consume more memory as needed (by a rompler e.g.).
+
 preset state:
 ```
 state.plugins.instruments.<uid>
