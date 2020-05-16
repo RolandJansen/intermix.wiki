@@ -41,7 +41,7 @@ here, the first container "intermix" defines the namespace or the receiver syste
 
 ### valueName
 
-The name of the property that will be altered by the action. In case of controller values, it is normally a good idea to give the same name to the method and to the property that will be altered. In the address above the action goes to a method called "frequency" so we would choose this as the valueName, too.
+The name of the property that will be altered by the action. In case of controller values, it is normally a good idea to give method and property the same name. In the address above the action goes to a method called "frequency" so we would choose this as the valueName, too.
 
 ### valueType
 
