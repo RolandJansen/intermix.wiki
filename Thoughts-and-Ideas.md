@@ -29,7 +29,6 @@ preset state:
 ```
 state.plugins.instruments.<uid>
 {
-    ...
     currentPreset: number, // [0; (n-1)], 
     presets: [
         "presetName1",
