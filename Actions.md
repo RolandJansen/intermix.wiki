@@ -9,7 +9,7 @@ interface IAction {
 
 The _address_ of an action is an OSC address string (more on that later) and the _payload_ can be any value of type _number_ or _string_ or an array with a combination of the former types.
 
-There are only a few predefined actions in intermix so every plugin can define their own ones. To archive this, intermix has to know about these types so it expects the plugin to have a property of name "actionsDefs" that holds an array of action definitions.
+There are only a few predefined actions in intermix so every plugin can define their own ones. To archive this, intermix has to know about these types so it expects the plugin to have a property of name "actionDefs" that holds an array of action definitions.
 
 An action definition is a plain object:
 ```
