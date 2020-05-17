@@ -43,7 +43,7 @@ here, the first container "intermix" defines the namespace or the receiver. The 
 
 The name of the property that will be altered by the action. In case of controller values, it is normally a good idea to give method and property the same name. In the address above, the action goes to a method called "frequency" so we would choose this as the valueName, too.
 
-It should be noted that _method_ and _property_ here are not members of the plugin class. _Method_ is an intermix reducer and _property_ is a key in the intermix store that holds the state of intermix and its plugins. Intermix is built around the Redux architecture so [reducers](https://redux.js.org/basics/reducers) and [store](https://redux.js.org/basics/store) are the exact same thing as in Redux.
+It should be noted that _method_ and _property_ here are not members of the plugin class. _Method_ is an intermix reducer and _property_ is a key in the intermix store that holds the state of intermix and its plugins. Intermix is built around the Redux architecture so [reducer](https://redux.js.org/basics/reducers) and [store](https://redux.js.org/basics/store) are the exact same thing as in Redux.
 
 ### valueType
 
