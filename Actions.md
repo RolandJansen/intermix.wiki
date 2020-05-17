@@ -113,4 +113,4 @@ will (probably) result in this action:
 
 ## Best Practice
 
-Make actions as simple as you can and use array values only when you have to. This means three atomic actions are better than one action with combined values or, in other words, use one action for one thing.
+Make actions as simple as possible and use array values only if it's inevitable. This means three atomic actions are better than one action with combined values or, in other words, use one action for one thing.
