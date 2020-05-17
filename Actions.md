@@ -91,7 +91,9 @@ will (probably) result in this action:
 }
 ```
 
-A more complex note definition. We can skip _value_ because there is nothing like a default note. And we can also skip _range_ because a range doesn't make sense with an array value. We could have used "note" as the _valueName_ but "lastPlayedNote" is more meaningful:
+A note action definition:
+
+We can skip _value_ because there is nothing like a default note. And we can also skip _range_ because a range doesn't make sense with an array value. We could have used "note" as the _valueName_ but "lastPlayedNote" is more meaningful:
 ```
 {
     address: "/intermix/plugin/instrument/<UID>/note",
