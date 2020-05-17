@@ -91,7 +91,7 @@ will (probably) result in this action:
 }
 ```
 
-or a (more complex) note definition. We can skip _value_ and _range_ because there is nothing like a default note and since it's a value of type array, a range doesn't make sense:
+or a more complex note definition. We can skip _value_ and _range_ because there is nothing like a default note and since it's a value of type array, a range doesn't make sense:
 ```
 {
     address: "/intermix/plugin/instrument/<UID>/note",
