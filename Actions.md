@@ -96,7 +96,7 @@ A note action definition:
 We can skip _value_ because there is nothing like a default note. And we can also skip _range_ because it doesn't make sense with an array value. We could have used "note" as _valueName_ but "lastPlayedNote" is more meaningful:
 ```
 {
-    address: "/intermix/plugin/instrument/<UID>/note",
+    address: "/intermix/plugin/instrument/{UID}/note",
     valueName: "lastPlayedNote",
     valueType: ["i", "i", "f", "f"],
     description: "note-value, velocity, duration (sec), starttime (sec)",
