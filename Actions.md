@@ -113,4 +113,4 @@ will (probably) result in this action:
 
 ## Best Practice
 
-Make actions as simple as possible. Three atomic actions are better than one action with combined values or, in other words, use one action for one thing.
+Make actions as simple as possible. Three atomic actions are better than one action with combined values. In other words: Use one action for one thing.
