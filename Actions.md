@@ -72,7 +72,6 @@ Describe the action in your own words. Since actionDefs can be easily parsed, a 
 ## Examples
 
 action definition:
-
 ```
 {
     address: "/intermix/plugin/instrument/{UID}/frequency",
@@ -89,6 +88,24 @@ will (probably) result in this action:
 {
     address: "/intermix/plugin/instrument/e23H/frequency",
     payload: 440,
+}
+```
+
+or a (more complex) note definition. We can skip _value_ and _range_ because there is nothing like a default note and since it's a value of type array, a range doesn't make sense:
+```
+{
+    address: "/intermix/plugin/instrument/<UID>/note",
+    valueName: "lastPlayedNote",
+    valueType: ["i", "i", "f", "f"],
+    description: "note-value, velocity, duration (sec), starttime (sec)",
+}
+```
+
+will (probably) result in this action:
+```
+{
+    address: "/intermix/plugin/instrument/e23H/note",
+    payload: [49, 127, 0.23, 42.23],
 }
 ```
 
