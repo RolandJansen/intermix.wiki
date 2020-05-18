@@ -57,7 +57,7 @@ If you combine these types, the payload has to be an array with the length of th
 
     valueType: ["i", "i", "f", "s"] -> value: [23, 42, 5.23, "hello"]
 
-However, there are scenarios where no payload is needed. In this case, the type of the resulting value must be true (T) or false (F) which will be interpreted as a float of either 0 or 1:
+However, there are scenarios where no payload is needed. In this case, the valueType must be true (T) or false (F) which will result in a float value of either 1 or 0:
 
 * true (T)
 * false (F)
