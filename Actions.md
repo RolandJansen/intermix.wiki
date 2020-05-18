@@ -47,7 +47,7 @@ It should be noted that _method_ and _property_ here are not members of the plug
 
 ### valueType
 
-An array with one or more strings that represent the the datatype of the payload of an action. Intermix knows three primitive types:
+An array with one or more strings that represent the datatype of the payload of an action. Intermix knows three primitive types:
 
 * Integer (i)
 * Float (f)
