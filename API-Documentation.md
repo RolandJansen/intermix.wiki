@@ -43,7 +43,9 @@ Complex Types:
 
 ## SeqPart
 
-### Prefix: /intermix/seqpart/{UID}
+SeqParts are not plugins but behave similarly.
+
+**Prefix:** /intermix/seqpart/{UID}
 
 | OSC Address   | Value Name  | Type          | Range   | Since | Comment |
 | ---           | ---         | ---           | ---     | ---   | ---     |
@@ -53,11 +55,13 @@ Complex Types:
 | /removeNote   | removedNote | Note(1)       | none    | 0.5   | Removes a note from the pattern |
 | /removeCtrl   | removedCtrl | Controller(2) | none    | 0.5   | Removes a controller from the pattern |
 
-You can bundle _/activateStep_ with any other of the actions.
+You can bundle _/activateStep_ with any of the other actions.
 
 ## Synth
 
-### Prefix: /intermix/plugin/{UID}
+**Plugin Type:** Instrument
+
+**Prefix:** /intermix/plugin/{UID}
 
 | OSC Address | Value Name | Type | Range | Since | Comment |
 | ---         | ---        | ---  | ---   | ---   | ---     |
@@ -66,7 +70,9 @@ You can bundle _/activateStep_ with any other of the actions.
 
 ## Sampler
 
-### Prefix: /intermix/plugin/{UID}
+**Plugin Type:** Instrument
+
+**Prefix:** /intermix/plugin/{UID}
 
 | OSC Address | Value Name | Type | Range | Since | Comment |
 | ---         | ---        | ---  | ---   | ---   | ---     |
