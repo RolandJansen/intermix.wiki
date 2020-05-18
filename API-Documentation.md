@@ -22,7 +22,7 @@ Complex Types:
 | OSC Address  | Value Name | Type       | Range | Since | Comment |
 | ---          | ---        | ---        | ---   | ---   | ---     |
 | /note        | note       | Note       | none  | 0.5   | A note value with velocity |
-| /volume      | volume     | Controller | [0;1] | 0.5   | loudness of all plugin voices |
+| /volume      | volume     | Controller | none  | 0.5   | loudness of all plugin voices |
 
 ## Sequencer
 
