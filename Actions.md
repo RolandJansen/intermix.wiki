@@ -71,9 +71,9 @@ With the following _actionDef_, the action `{ address: "/sequencer/start" }` wou
 }
 ```
 
-**A note on booleans:** You might wonder why OSC booleans will be interpreted as numbers. This has the advantage, that you can alter other values with these valueTypes(*). You can use this to build _syntactic sugar_ in your API. E.g. you can build an action which sets a pointer to 0 or you can build another action "/.../reset" of type "F" which does the same but is easier to understand for users.
+**A note on booleans:** You might wonder why OSC booleans will be interpreted as numbers. This has the advantage, that you can alter other values(*) with these valueTypes. You can use this to build _syntactic sugar_ in your API. E.g. you can build an action which sets a pointer to 0 or you can build another action "/.../reset" of type "F" which does the same but is easier to understand for users.
 
-(*): You can alter integer and float values because in javascript they are technically the same.
+(*): Both integer and float values can be set because in javascript they are technically the same.
 
 ### value (optional)
 
