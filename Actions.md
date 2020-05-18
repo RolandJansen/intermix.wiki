@@ -47,7 +47,7 @@ It should be noted that _method_ and _property_ here are not members of the plug
 
 ### valueType
 
-The data type of the payload of the action. Intermix knows 3 types:
+The data type of the payload of the action. Intermix knows three primitive types similar to OSC:
 
 * Integer (i)
 * Float (f)
