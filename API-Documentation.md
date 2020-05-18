@@ -1,6 +1,34 @@
-Prefix: /intermix/plugin/{UID}
+Type can be one of the following:
+
+Primitive Types:
+
+* Integer (i)
+* Float (f)
+* String (s)
+* True (T)
+* False (F)
+
+Complex Types:
+
+* Note (",iiff" -> note-value, velocity, duration (sec), starttime (sec))
+* Controller (",ff" -> control-value, starttime (sec))
+
+## Common Messages for Instruments
+
+**Plugin Type:** Instrument
+
+**Prefix:** /intermix/plugin/{UID}
+
+| OSC Address  | Value Name | Type       | Range | Since | Comment |
+| ---          | ---        | ---        | ---   | ---   | ---     |
+| /note        | note       | Note       | none  | 0.5   | A note value with velocity |
+| /volume      | volume     | Controller | [0;1] | 0.5   | loudness of all plugin voices |
 
 ## Sequencer
+
+**Plugin Type:** Controller
+
+**Prefix:** /intermix/plugin/{UID}
 
 | OSC Address  | Value Name | Type | Range   | Since | Comment |
 | ---          | ---        | ---  | ---     | ---   | ---     |
@@ -13,8 +41,38 @@ Prefix: /intermix/plugin/{UID}
 | /loop/end    | loopEnd    | i    | none    | 0.5   | sets the loop endpoint in steps |
 | /loop/active | loopActive | f    | [0;1]   | 0.5   | sets the loop active/inactive |
 
+## SeqPart
 
+### Prefix: /intermix/seqpart/{UID}
 
+| OSC Address   | Value Name  | Type          | Range   | Since | Comment |
+| ---           | ---         | ---           | ---     | ---   | ---     |
+| /activateStep | activeStep  | i             | none    | 0.5   | Chooses the step where the next operation will take place |
+| /addNote      | addedNote   | Note(1)       | none    | 0.5   | Adds a note to the pattern |
+| /addCtrl      | addedCtrl   | Controller(2) | none    | 0.5   | Adds a controller to the pattern |
+| /removeNote   | removedNote | Note(1)       | none    | 0.5   | Removes a note from the pattern |
+| /removeCtrl   | removedCtrl | Controller(2) | none    | 0.5   | Removes a controller from the pattern |
+
+You can bundle _/activateStep_ with any other of the actions.
+
+## Synth
+
+### Prefix: /intermix/plugin/{UID}
+
+| OSC Address | Value Name | Type | Range | Since | Comment |
+| ---         | ---        | ---  | ---   | ---   | ---     |
+| /envAttack  | envAttack  | f    | [0;1] | 0.5   | Filter Envelope Attack |
+| /envDecay   | envDecay   | f    | [0;1] | 0.5   | Filter Envelope Decay |
+
+## Sampler
+
+### Prefix: /intermix/plugin/{UID}
+
+| OSC Address | Value Name | Type | Range | Since | Comment |
+| ---         | ---        | ---  | ---   | ---   | ---     |
+| /stop       | 
+
+# V0.3.0 doc
 
 ## Classes
 
