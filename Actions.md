@@ -55,7 +55,7 @@ The data type of the payload of the action. Intermix knows 3 types:
 
 If you combine these types, the payload has to be an array with the length of the valueType. The types must be used in the exact same order:
 
-    valueType: ["i", "i", "f", "s"] -> value: [23, 42, 5.23, "hello"]
+    valueType: ["i", "i", "f", "s"] -> payload: [23, 42, 5.23, "hello"]
 
 However, there are scenarios where no payload is needed. In this case, the valueType must be true (T) or false (F) which will result in a number value of either 1 or 0:
 
