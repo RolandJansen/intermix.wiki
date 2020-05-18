@@ -4,14 +4,15 @@ Prefix: /intermix/plugin/{UID}
 
 | OSC Address  | Value Name | Type | Range   | Since | Comment |
 | ---          | ---        | ---  | ---     | ---   | ---     |
-| /start       | state      | i    | none    | 0.5   | starts sequencing (value doesn't matter) |
-| /pause       | state      | i    | none    | 0.5   | stops sequencing (value doesn't matter) |
-| /stop        | state      | i    | none    | 0.5   | stops sequencing and resets the score pointer (value doesn't matter) |
+| /start       | state      | T    | none    | 0.5   | starts sequencing |
+| /pause       | state      | F    | none    | 0.5   | stops sequencing |
+| /reset       | pointer    | F    | none    | 0.5   | sets the score pointer to 0 (syntactic sugar for /pointer) |
+| /pointer     | pointer    | i    | none    | 0.5   | jump to a specific step in the score |
 | /bpm         | bpm        | f    | [0;240] | 0.5   | sets tempo in BeatsPerMinute |
 | /loop/start  | loopStart  | i    | none    | 0.5   | sets the loop startpoint in steps |
 | /loop/end    | loopEnd    | i    | none    | 0.5   | sets the loop endpoint in steps |
 | /loop/active | loopActive | f    | [0;1]   | 0.5   | sets the loop active/inactive |
-| /pointer     | pointer    | i    | none    | 0.5   | jump to a specific step in the score |
+
 
 
 
