@@ -76,7 +76,7 @@ would result in the action
 
 This would set `sequencerRunning` to `1` (no payload needed).
 
-**A note on booleans:** There are two reasons why booleans are handled as numbers. First, the OSC specification has no native boolean type. Second, the advantage is that you can alter other values(*) with these valueTypes. This can come in handy to build _syntactic sugar_ to enhance your API. Imagine you have an action defined that sets a pointer. Then you can additionally define another action "/.../reset" with valueType "F" that sets the pointer to 0 and is easier to understand for users.
+**A note on booleans:** There are two reasons why booleans are handled as numbers. First, the OSC specification has no native boolean type. Second, you can alter other values(*) with these valueTypes. This can come in handy to build _syntactic sugar_ to enhance your API. Imagine you have an action defined that sets a pointer. Then you can additionally define another action "/.../reset" with valueType "F" that sets the pointer to 0 and is easier to understand for users.
 
 (*): Both integer and float values can be set because in javascript they are technically the same.
 
