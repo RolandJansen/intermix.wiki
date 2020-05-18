@@ -1,6 +1,6 @@
 ## Basics
 
-All intermix components communicate through actions. An action is an amalgam of a [Redux action](https://redux.js.org/basics/actions) and an [OSC](http://opensoundcontrol.org/spec-1_0) message:
+All intermix components communicate through _actions_. An action is an amalgam of a [Redux action](https://redux.js.org/basics/actions) and an [OSC](http://opensoundcontrol.org/spec-1_0) message:
 
 ```
 interface IAction {
