@@ -1,3 +1,20 @@
+Prefix: /intermix/plugin/{UID}
+
+## Sequencer
+
+| OSC Address  | Value Name | Type | Range   | Since | Comment |
+| ---          | ---        | ---  | ---     | ---   | ---     |
+| /start       | state      | i    | none    | 0.5   | starts sequencing (value doesn't matter) |
+| /pause       | state      | i    | none    | 0.5   | stops sequencing (value doesn't matter) |
+| /stop        | state      | i    | none    | 0.5   | stops sequencing and resets the score pointer (value doesn't matter) |
+| /bpm         | bpm        | f    | [0;240] | 0.5   | sets tempo in BeatsPerMinute |
+| /loop/start  | loopStart  | i    | none    | 0.5   | sets the loop startpoint in steps |
+| /loop/end    | loopEnd    | i    | none    | 0.5   | sets the loop endpoint in steps |
+| /loop/active | loopActive | f    | [0;1]   | 0.5   | sets the loop active/inactive |
+| /pointer     | pointer    | i    | none    | 0.5   | jump to a specific step in the score |
+
+
+
 ## Classes
 
 <dl>
