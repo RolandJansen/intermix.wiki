@@ -62,7 +62,7 @@ However, there are scenarios where no payload is needed. In this case, the value
 * true (T)
 * false (F)
 
-With the following _actionDef_, the action `{ address: "/sequencer/start" }` would set `sequencerRunning` to `1`.
+The following _actionDef_
 ```
 {
     address: "/sequencer/start"
@@ -70,6 +70,11 @@ With the following _actionDef_, the action `{ address: "/sequencer/start" }` wou
     valueName: sequencerRunning,
 }
 ```
+would result in an action like
+
+    { address: "/sequencer/start" }
+
+This would set `sequencerRunning` to `1` (note that there's no payload defined).
 
 **A note on booleans:** You might wonder why OSC booleans will be interpreted as numbers. This has the advantage, that you can alter other values(*) with these valueTypes. You can use this to build _syntactic sugar_ in your API. E.g. you have an action defined that sets a pointer. Then you can additionally define another action "/.../reset" with valueType "F" that sets the pointer to 0 and is easier to understand for users.
 
