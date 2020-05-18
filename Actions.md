@@ -5,7 +5,7 @@ All intermix components communicate through _actions_. An action is a plain obje
 ```
 interface IAction {
     address: string,
-    payload?: number | string | (number|string)[]
+    payload?: number | string | (number|string)[],
 }
 ```
 
@@ -23,8 +23,8 @@ interface IActionDef {
     address: string,
     valueName: string,
     valueType: ("i"|"f"|"s")[],
-    value?: number | string | (number|string)[]
-    range?: [number, number]
+    value?: number | string | (number|string)[],
+    range?: [number, number],
     description?: string,    
 }
 ```
