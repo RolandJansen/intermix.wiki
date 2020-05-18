@@ -47,13 +47,13 @@ SeqParts are not plugins but behave similarly.
 
 **Prefix:** /intermix/seqpart/{UID}
 
-| OSC Address   | Value Name  | Type          | Range   | Since | Comment |
-| ---           | ---         | ---           | ---     | ---   | ---     |
-| /activateStep | activeStep  | i             | none    | 0.5   | Chooses the step where the next operation will take place |
-| /addNote      | addedNote   | Note(1)       | none    | 0.5   | Adds a note to the pattern |
-| /addCtrl      | addedCtrl   | Controller(2) | none    | 0.5   | Adds a controller to the pattern |
-| /removeNote   | removedNote | Note(1)       | none    | 0.5   | Removes a note from the pattern |
-| /removeCtrl   | removedCtrl | Controller(2) | none    | 0.5   | Removes a controller from the pattern |
+| OSC Address   | Value Name  | Type       | Range   | Since | Comment |
+| ---           | ---         | ---        | ---     | ---   | ---     |
+| /activateStep | activeStep  | i          | none    | 0.5   | Chooses the step where the next operation will take place |
+| /addNote      | addedNote   | Note       | none    | 0.5   | Adds a note to the pattern |
+| /addCtrl      | addedCtrl   | Controller | none    | 0.5   | Adds a controller to the pattern |
+| /removeNote   | removedNote | Note       | none    | 0.5   | Removes a note from the pattern |
+| /removeCtrl   | removedCtrl | Controller | none    | 0.5   | Removes a controller from the pattern |
 
 You can bundle _/activateStep_ with any of the other actions.
 
