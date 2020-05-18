@@ -70,7 +70,7 @@ The following _actionDef_
     valueName: sequencerRunning,
 }
 ```
-would result in an action like
+would result in the action
 
     { address: "/sequencer/start" }
 
