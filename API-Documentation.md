@@ -6,8 +6,8 @@ Prefix: /intermix/plugin/{UID}
 | ---          | ---        | ---  | ---     | ---   | ---     |
 | /start       | state      | T    | none    | 0.5   | starts sequencing |
 | /pause       | state      | F    | none    | 0.5   | stops sequencing |
-| /reset       | pointer    | F    | none    | 0.5   | sets the score pointer to 0 (syntactic sugar for /pointer) |
 | /pointer     | pointer    | i    | none    | 0.5   | jump to a specific step in the score |
+| /reset       | pointer    | F    | none    | 0.5   | sets the score pointer to 0 (syntactic sugar for /pointer) |
 | /bpm         | bpm        | f    | [0;240] | 0.5   | sets tempo in BeatsPerMinute |
 | /loop/start  | loopStart  | i    | none    | 0.5   | sets the loop startpoint in steps |
 | /loop/end    | loopEnd    | i    | none    | 0.5   | sets the loop endpoint in steps |
