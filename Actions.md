@@ -57,6 +57,22 @@ If you combine these types, the payload has to be an array with the length of th
 
     valueType: ["i", "i", "f", "s"] -> value: [23, 42, 5.23, "hello"]
 
+However, there are scenarios where no payload is needed. In this case, the type of the resulting value must be true (T) or false (F) which will be interpreted as a float of either 0 or 1:
+
+* true (T)
+* false (F)
+
+With the following _actionDef_, the action `{ address: "/sequencer/start" }` would set `sequencerRunning` to `1`.
+```
+{
+    address: "/sequencer/start"
+    valueType: ["T"],
+    valueName: sequencerRunning,
+}
+```
+
+**A note on booleans:** You might wonder why OSC booleans will be interpreted as floats. This has the advantage, that you can alter other float values with these valueTypes. You can use this to build _syntactic sugar_ in your API. E.g. you can build an action which sets a pointer to 0 or you can build another action "/.../reset" of type "F" which does the same but is easier to understand for users.
+
 ### value (optional)
 
 You can specify a default value which is useful to preconfigure the plugin. If no value is given, intermix uses an initial value of 0 or "" (empty string) or an array according to the _valueType_.
