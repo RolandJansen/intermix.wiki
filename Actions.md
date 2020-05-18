@@ -57,7 +57,7 @@ If you combine these types, the payload has to be an array with the length of th
 
     valueType: ["i", "i", "f", "s"] -> value: [23, 42, 5.23, "hello"]
 
-However, there are scenarios where no payload is needed. In this case, the valueType must be true (T) or false (F) which will result in a float value of either 1 or 0:
+However, there are scenarios where no payload is needed. In this case, the valueType must be true (T) or false (F) which will result in a number value of either 1 or 0:
 
 * true (T)
 * false (F)
@@ -71,7 +71,9 @@ With the following _actionDef_, the action `{ address: "/sequencer/start" }` wou
 }
 ```
 
-**A note on booleans:** You might wonder why OSC booleans will be interpreted as floats. This has the advantage, that you can alter other float values with these valueTypes. You can use this to build _syntactic sugar_ in your API. E.g. you can build an action which sets a pointer to 0 or you can build another action "/.../reset" of type "F" which does the same but is easier to understand for users.
+**A note on booleans:** You might wonder why OSC booleans will be interpreted as numbers. This has the advantage, that you can alter other values with these valueTypes(*). You can use this to build _syntactic sugar_ in your API. E.g. you can build an action which sets a pointer to 0 or you can build another action "/.../reset" of type "F" which does the same but is easier to understand for users.
+
+(*): You can alter integer and float values because in javascript they are technically the same.
 
 ### value (optional)
 
