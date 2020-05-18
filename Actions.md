@@ -90,7 +90,7 @@ An array with two numbers that can be specified for integer and float values. If
 
 ### description (optional)
 
-Describe the action in your own words. Since actionDefs can be easily parsed, a description can be useful to auto-generate documentation.
+A string that describes the action in your own words. Since actionDefs can be easily parsed, a description can be useful to auto-generate documentation.
 
 ## Examples
 
