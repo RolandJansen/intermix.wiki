@@ -5,11 +5,11 @@ All intermix components communicate through _actions_. An action is an amalgam o
 ```
 interface IAction {
     address: string,
-    payload: number | string | (number|string)[]
+    payload?: number | string | (number|string)[]
 }
 ```
 
-The _address_ of an action is an OSC address string (more on that later). The _payload_ can be any value of type _number_ or _string_ or an array with a combination of these.
+The _address_ of an action is an OSC address string (more on that later). The _payload_ can be any value of type _number_ or _string_ or an array with a combination of these. Payload is optional.
 
 Intermix distinguishes between integer and float numbers while javascript only knows the data type number (which is always a 64bit float). The OSC type _blob_ is not supported.
 
