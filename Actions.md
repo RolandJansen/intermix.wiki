@@ -65,7 +65,7 @@ However there are scenarios where no payload is needed. In this case, the valueT
 The following _actionDef_
 ```
 {
-    address: "/sequencer/start"
+    address: "/sequencer/start",
     valueType: ["T"],
     valueName: sequencerRunning,
 }
@@ -101,7 +101,7 @@ action definition:
     valueName: "frequency",
     valueType: ["i"],
     value: 440,
-    range: [0, 22050]
+    range: [0, 22050],
     description: "Sets the frequency of something",
 }
 ```
