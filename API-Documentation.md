@@ -30,16 +30,19 @@ Complex Types:
 
 **Prefix:** /intermix/plugin/{UID}
 
-| OSC Address  | Value Name | Type | Range   | Since | Comment |
-| ---          | ---        | ---  | ---     | ---   | ---     |
-| /start       | state      | T    | none    | 0.5   | starts sequencing |
-| /pause       | state      | F    | none    | 0.5   | stops sequencing |
-| /pointer     | pointer    | i    | none    | 0.5   | jump to a specific step in the score |
-| /reset       | pointer    | F    | none    | 0.5   | sets the score pointer to 0 (syntactic sugar for /pointer) |
-| /bpm         | bpm        | f    | [0;240] | 0.5   | sets tempo in BeatsPerMinute |
-| /loop/start  | loopStart  | i    | none    | 0.5   | sets the loop startpoint in steps |
-| /loop/end    | loopEnd    | i    | none    | 0.5   | sets the loop endpoint in steps |
-| /loop/active | loopActive | f    | [0;1]   | 0.5   | sets the loop active/inactive |
+| OSC Address   | Value Name  | Type | Range   | Since | Comment |
+| ---           | ---         | ---  | ---     | ---   | ---     |
+| /start        | state       | T    | none    | 0.5   | starts sequencing |
+| /pause        | state       | F    | none    | 0.5   | stops sequencing |
+| /pointer      | pointer     | i    | none    | 0.5   | jump to a specific step in the score |
+| /reset        | pointer     | F    | none    | 0.5   | sets the score pointer to 0 (syntactic sugar for /pointer) |
+| /bpm          | bpm         | f    | [0;240] | 0.5   | sets tempo in BeatsPerMinute |
+| /loop/start   | loopStart   | i    | none    | 0.5   | sets the loop startpoint in steps |
+| /loop/end     | loopEnd     | i    | none    | 0.5   | sets the loop endpoint in steps |
+| /loop/active  | loopActive  | f    | [0;1]   | 0.5   | sets the loop active/inactive |
+| /activateStep | activeStep  | i    | none    | 0.5   | Chooses the step where the next operation will take place |
+| /addPart      | addedPart   | s    | none    | 0.5   | Adds a part reference to the active step |
+| /removePart   | removedPart | s    | none    | 0.5   | Removes a part reference from the active step |
 
 ## SeqPart
 
