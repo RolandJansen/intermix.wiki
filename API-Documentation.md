@@ -53,7 +53,7 @@ SeqParts are not plugins but behave similarly.
 | OSC Address   | Value Name  | Type       | Range   | Since | Comment |
 | ---           | ---         | ---        | ---     | ---   | ---     |
 | /activateStep | activeStep  | i          | none    | 0.5   | Chooses the step where the next operation will take place |
-| /addNote      | addedNote   | Note       | none    | 0.5   | Adds a note to the pattern |
+| /addNote      | note        | Note       | none    | 0.5   | Adds a note to the pattern |
 | /addCtrl      | addedCtrl   | Controller | none    | 0.5   | Adds a controller to the pattern |
 | /removeNote   | removedNote | Note       | none    | 0.5   | Removes a note from the pattern |
 | /removeCtrl   | removedCtrl | Controller | none    | 0.5   | Removes a controller from the pattern |
