@@ -116,13 +116,13 @@ will (probably) result in this action:
 
 A note action definition:
 
-We can skip _value_ because there is nothing like a default note. And we can also skip _range_ because it doesn't make sense with an array value. We could have used "note" as _valueName_ but "lastPlayedNote" is more meaningful:
+We can skip _value_ because there is nothing like a default note. And we can also skip _range_ because it doesn't make sense with an array value. Since this is a realtime event, we use the same _valueName_ as the method in the _address_ pattern:
 ```
 {
     address: "/intermix/plugin/instrument/{UID}/note",
-    valueName: "lastPlayedNote",
-    valueType: ["i", "i", "f", "f"],
-    description: "note-value, velocity, duration (sec), starttime (sec)",
+    valueName: "note",
+    valueType: ["i", "i", "f"],
+    description: "note-value, velocity, duration (sec)",
 }
 ```
 
