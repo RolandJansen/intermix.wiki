@@ -122,7 +122,7 @@ We can skip _value_ because there is nothing like a default note. And we can als
     address: "/intermix/plugin/instrument/{UID}/note",
     valueName: "note",
     valueType: ["i", "i", "f"],
-    description: "midi-like note number, velocity, duration in sec.",
+    description: "midi-like note number, velocity, duration in seconds",
 }
 ```
 
