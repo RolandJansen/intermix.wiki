@@ -133,6 +133,7 @@ will (probably) result in this action:
     payload: [49, 127, 0.23, 42.23],
 }
 ```
+Remember that "note" is a builtin action for instruments and you don't have to define it yourself.
 
 ## Best Practice
 
