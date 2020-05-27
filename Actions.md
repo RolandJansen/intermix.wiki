@@ -15,7 +15,7 @@ The _address_ of an action is an OSC address string. _typeTag_ defines the type 
 
 Intermix distinguishes between integer and float values while javascript only knows the datatype number (which is always a 64bit float). The OSC type _blob_ is not supported.
 
-Normally you don't have to assemble those actions for yourself as intermix generates action-creator functions that are more convenient to use.
+Normally you don't have to assemble those actions for yourself. Intermix generates action-creator functions that are more convenient to use.
 
 ## Action Definitions
 
