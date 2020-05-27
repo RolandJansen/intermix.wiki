@@ -1,19 +1,19 @@
 ## Basics
 
-All intermix components communicate through _actions_. An action is a plain object and an amalgam of a [Redux action](https://redux.js.org/basics/actions) and an [OSC](http://opensoundcontrol.org/spec-1_0) message:
+All intermix components communicate through _actions_. An action is a plain object and an amalgam of an [OSC](http://opensoundcontrol.org/spec-1_0) message and a [Redux action](https://redux.js.org/basics/actions):
 
 ```
-interface IAction {
-    address: string,
-    typeTag: string,
-    payload?: number | string | (number|string)[],
-    valueName?: string,
+interface IOscAction {
+    address: string;
+    typeTag: string;
+    type: string;
+    payload?: number | string | (number|string)[];
 }
 ```
 
-The _address_ of an action is an OSC address string (more on that later). The _payload_ can be any value of type _number_ or _string_ or an array with a combination of these. Payload is optional.
+The _address_ of an action is an OSC address string. _typeTag_ defines the type of payload, _type_ is required by Redux and specifies the key in the Redux store. The _payload_ can be any value of type _number_ or _string_ or an array with a combination of them. Payload is optional. More on these terms later.
 
-Intermix distinguishes between integer and float numbers while javascript only knows the data type number (which is always a 64bit float). The OSC type _blob_ is not supported.
+Intermix distinguishes between integer and float values while javascript only knows the datatype number (which is always a 64bit float). The OSC type _blob_ is not supported.
 
 ## Action Definitions
 
@@ -21,13 +21,13 @@ There are only a few predefined actions in intermix so every plugin has to defin
 
 An action definition is a plain object:
 ```
-interface IActionDef {
-    address: string,
-    valueName: string,
-    valueType: ("i"|"f"|"s")[],
-    value?: number | string | (number|string)[],
-    range?: [number, number],
-    description?: string,    
+interface IOscActionDef {
+    address: string;
+    typeTag: string;
+    valueName?: string;
+    value?: number | string | (number|string)[];
+    range?: [number, number];
+    description?: string;
 }
 ```
 
