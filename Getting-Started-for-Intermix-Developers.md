@@ -1,3 +1,7 @@
+This is quite old and should be rewritten. One thing that is really important:
+
+Intermix >=0.5.0 relies on Node V10.x. Older versions won't work because they are not supported by prettier 2.x. So there should be an environment recommendations first.
+
 The Intermix development process is based on node.js and npm so these tools should be installed. After cloning the repository you'll have to install the development dependencies:
 
     $ git clone https://github.com/RolandJansen/intermix.js.git
