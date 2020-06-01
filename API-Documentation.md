@@ -1,17 +1,25 @@
 Type can be one of the following:
 
-Primitive Types:
+Basic Types:
 
-* Integer (i)
-* Float (f)
-* String (s)
-* True (T)
-* False (F)
+| Type Tag | Type    | Javascript Type |
+| ---      | ---     | ---             |
+| i        | Integer | number          |
+| f        | Float   | number          |
+| s        | String  | string          |
+| b        | Blob    | ArrayBuffer     |
+
+Additional Types
+
+| Type Tag | Type  | Javascript Type |
+| ---      | ---   | ---             |
+| T        | True  | 1 (number)      |
+| F        | False | 0 (number)      |
 
 Complex Types:
 
-* Note (",iiff" -> note-value, velocity, duration (sec), starttime (sec))
-* Controller (",ff" -> control-value, starttime (sec))
+* Note (",siiff" -> name, note-value, velocity, duration (sec), starttime (sec))
+* Controller (",sff" -> name, control-value, starttime (sec))
 
 ## Common Messages for Instruments
 
