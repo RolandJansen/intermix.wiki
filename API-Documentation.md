@@ -44,9 +44,9 @@ Complex Types:
 | OSC Address     | Value Name  | Type | Range   | Since | Comment |
 | ---             | ---         | ---  | ---     | ---   | ---     |
 | /start          | state       | T    | none    | 0.5.0 | starts sequencing |
-| /pause          | state       | F    | none    | 0.5.0 | stops sequencing |
+| /stop           | state       | F    | none    | 0.5.0 | stops sequencing |
 | /pointer        | pointer     | i    | none    | 0.5.0 | jump to a specific step in the score |
-| /reset          | pointer     | F    | none    | 0.5.0 | sets the score pointer to 0 (syntactic sugar for /pointer) |
+| /reset          | pointer     | F    | none    | 0.5.0 | stops and sets the score pointer to 0 (syntactic sugar for /pointer) |
 | /bpm            | bpm         | f    | [0;240] | 0.5.0 | sets tempo in BeatsPerMinute |
 | /loopStart      | loopStart   | i    | none    | 0.5.0 | sets the loop startpoint in steps |
 | /loopEnd        | loopEnd     | i    | none    | 0.5.0 | sets the loop endpoint in steps |
