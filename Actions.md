@@ -7,8 +7,14 @@ interface IOscAction {
     address: string;
     typeTag: string;
     type: string;
-    payload?: number | string | (number|string)[];
+    payload?: number | string | (number | string)[] | ArrayBuffer | procedure;
 }
+```
+
+_procedure_ must be a pure Javascript function with no return value:
+
+```
+type procedure = () => void;
 ```
 
 The _address_ of an action is an OSC address string. _typeTag_ defines the type of payload, _type_ is required by Redux and specifies the key in the Redux store. The _payload_ can be any value of type _number_ or _string_ or an array with a combination of them. Payload is optional. More on these terms later.
@@ -26,11 +32,18 @@ An action definition is a plain object:
 interface IOscActionDef {
     address: string;
     typeTag: string;
+    value?: number | string | (number | string)[] | ArrayBuffer | procedure;
     valueName?: string;
-    value?: number | string | (number|string)[];
     range?: [number, number];
+    process?: reducerLogic;
     description?: string;
 }
+```
+
+Where reducerLogic must be function that returns an object with a subset of the plugins state. It will be injected into the appropriate reducer and can be used to manipulate the state in more versatile ways:
+
+```
+type reducerLogic = () => IState;
 ```
 
 ### address
