@@ -11,7 +11,7 @@ interface IOscAction {
 }
 ```
 
-Where _procedure_ must be a pure Javascript function with no return value:
+Where _procedure_ can be a any function with no return value:
 
 ```
 type procedure = () => void;
@@ -40,7 +40,7 @@ interface IOscActionDef {
 }
 ```
 
-Where _reducerLogic_ must be function that returns an object with a subset of the plugins state. It will be injected into the appropriate reducer and can be used to manipulate the state in more versatile ways:
+Where _reducerLogic_ can be any function that returns an object with a subset of the plugins state. It will be injected into the appropriate reducer and can be used to manipulate the state in more versatile ways:
 
 ```
 type reducerLogic = () => IState;
