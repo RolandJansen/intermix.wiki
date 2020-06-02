@@ -11,10 +11,13 @@ Basic Types:
 
 Additional Types
 
-| Type Tag | Type  | Javascript Type |
-| ---      | ---   | ---             |
-| T        | True  | 1 (number)      |
-| F        | False | 0 (number)      |
+| Type Tag | Type      | Javascript Type |
+| ---      | ---       | ---             |
+| t        | timetag   | number          |
+| T        | True      | 1 (number)      |
+| F        | False     | 0 (number)      |
+| N        | Nil       | -               |
+| P        | Procedure | function        |
 
 Complex Types:
 
