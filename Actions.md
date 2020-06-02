@@ -11,7 +11,7 @@ interface IOscAction {
 }
 ```
 
-_procedure_ must be a pure Javascript function with no return value:
+Where _procedure_ must be a pure Javascript function with no return value:
 
 ```
 type procedure = () => void;
