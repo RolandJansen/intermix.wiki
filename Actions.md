@@ -40,7 +40,7 @@ interface IOscActionDef {
 }
 ```
 
-Where reducerLogic must be function that returns an object with a subset of the plugins state. It will be injected into the appropriate reducer and can be used to manipulate the state in more versatile ways:
+Where _reducerLogic_ must be function that returns an object with a subset of the plugins state. It will be injected into the appropriate reducer and can be used to manipulate the state in more versatile ways:
 
 ```
 type reducerLogic = () => IState;
