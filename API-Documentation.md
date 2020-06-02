@@ -19,10 +19,14 @@ Additional Types
 | N        | Nil       | -               |
 | P        | Procedure | function        |
 
-Complex Types:
+## System
 
-* Note (",siiff" -> name, note-value, velocity, duration (sec), starttime (sec))
-* Controller (",sff" -> name, control-value, starttime (sec))
+**Prefix:** /intermix/system
+
+| OSC Address  | Value Name | Type  | Range | Since | Comment |
+| ---          | ---        | ---   | ---   | ---   | ---     |
+| /remove      | -          | s     | none  | 0.5.0 | Deletes an item from the store (payload is the item ID) |
+
 
 ## Common Messages for Instruments
 
@@ -30,10 +34,10 @@ Complex Types:
 
 **Prefix:** /intermix/plugin/{UID}
 
-| OSC Address  | Value Name | Type       | Range | Since | Comment |
-| ---          | ---        | ---        | ---   | ---   | ---     |
-| /note        | note       | Note       | none  | 0.5.0 | A note value with velocity |
-| /volume      | volume     | Controller | none  | 0.5.0 | loudness of all plugin voices |
+| OSC Address  | Value Name | Type  | Range | Since | Comment |
+| ---          | ---        | ---   | ---   | ---   | ---     |
+| /note        | note       | siiff | none  | 0.5.0 | A note value with velocity |
+| /volume      | volume     | sff   | none  | 0.5.0 | loudness of all plugin voices |
 
 ## Sequencer
 
