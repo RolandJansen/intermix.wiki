@@ -32,8 +32,8 @@ Complex Types:
 
 | OSC Address  | Value Name | Type       | Range | Since | Comment |
 | ---          | ---        | ---        | ---   | ---   | ---     |
-| /note        | note       | Note       | none  | 0.5   | A note value with velocity |
-| /volume      | volume     | Controller | none  | 0.5   | loudness of all plugin voices |
+| /note        | note       | Note       | none  | 0.5.0 | A note value with velocity |
+| /volume      | volume     | Controller | none  | 0.5.0 | loudness of all plugin voices |
 
 ## Sequencer
 
@@ -41,19 +41,20 @@ Complex Types:
 
 **Prefix:** /intermix/plugin/{UID}
 
-| OSC Address   | Value Name  | Type | Range   | Since | Comment |
-| ---           | ---         | ---  | ---     | ---   | ---     |
-| /start        | state       | T    | none    | 0.5   | starts sequencing |
-| /pause        | state       | F    | none    | 0.5   | stops sequencing |
-| /pointer      | pointer     | i    | none    | 0.5   | jump to a specific step in the score |
-| /reset        | pointer     | F    | none    | 0.5   | sets the score pointer to 0 (syntactic sugar for /pointer) |
-| /bpm          | bpm         | f    | [0;240] | 0.5   | sets tempo in BeatsPerMinute |
-| /loop/start   | loopStart   | i    | none    | 0.5   | sets the loop startpoint in steps |
-| /loop/end     | loopEnd     | i    | none    | 0.5   | sets the loop endpoint in steps |
-| /loop/active  | loopActive  | f    | [0;1]   | 0.5   | sets the loop active/inactive |
-| /activateStep | activeStep  | i    | none    | 0.5   | Chooses the step where the next operation will take place |
-| /addPart      | addedPart   | s    | none    | 0.5   | Adds a part reference to the active step |
-| /removePart   | removedPart | s    | none    | 0.5   | Removes a part reference from the active step |
+| OSC Address     | Value Name  | Type | Range   | Since | Comment |
+| ---             | ---         | ---  | ---     | ---   | ---     |
+| /start          | state       | T    | none    | 0.5.0 | starts sequencing |
+| /pause          | state       | F    | none    | 0.5.0 | stops sequencing |
+| /pointer        | pointer     | i    | none    | 0.5.0 | jump to a specific step in the score |
+| /reset          | pointer     | F    | none    | 0.5.0 | sets the score pointer to 0 (syntactic sugar for /pointer) |
+| /bpm            | bpm         | f    | [0;240] | 0.5.0 | sets tempo in BeatsPerMinute |
+| /loopStart      | loopStart   | i    | none    | 0.5.0 | sets the loop startpoint in steps |
+| /loopEnd        | loopEnd     | i    | none    | 0.5.0 | sets the loop endpoint in steps |
+| /loopActivate   | loopActive  | T    | none    | 0.5.0 | sets the loop active |
+| /loopDeactivate | loopActive  | F    | none    | 0.5.0 | sets the loop inactive |
+| /activeStep     | activeStep  | i    | none    | 0.5.0 | Chooses the step where the next operation will take place |
+| /addPart        | addedPart   | s    | none    | 0.5.0 | Adds a part reference to the active step |
+| /removePart     | removedPart | s    | none    | 0.5.0 | Removes a part reference from the active step |
 
 ## SeqPart
 
@@ -63,11 +64,11 @@ SeqParts are not plugins but behave similarly.
 
 | OSC Address   | Value Name  | Type       | Range   | Since | Comment |
 | ---           | ---         | ---        | ---     | ---   | ---     |
-| /activateStep | activeStep  | i          | none    | 0.5   | Chooses the step where the next operation will take place |
-| /addNote      | note        | Note       | none    | 0.5   | Adds a note to the pattern |
-| /addCtrl      | addedCtrl   | Controller | none    | 0.5   | Adds a controller to the pattern |
-| /removeNote   | removedNote | Note       | none    | 0.5   | Removes a note from the pattern |
-| /removeCtrl   | removedCtrl | Controller | none    | 0.5   | Removes a controller from the pattern |
+| /activateStep | activeStep  | i          | none    | 0.5.0 | Chooses the step where the next operation will take place |
+| /addNote      | note        | Note       | none    | 0.5.0 | Adds a note to the pattern |
+| /addCtrl      | addedCtrl   | Controller | none    | 0.5.0 | Adds a controller to the pattern |
+| /removeNote   | removedNote | Note       | none    | 0.5.0 | Removes a note from the pattern |
+| /removeCtrl   | removedCtrl | Controller | none    | 0.5.0 | Removes a controller from the pattern |
 
 You can bundle _/activateStep_ with any of the other actions.
 
@@ -79,8 +80,8 @@ You can bundle _/activateStep_ with any of the other actions.
 
 | OSC Address | Value Name | Type | Range | Since | Comment |
 | ---         | ---        | ---  | ---   | ---   | ---     |
-| /envAttack  | envAttack  | f    | [0;1] | 0.5   | Filter Envelope Attack |
-| /envDecay   | envDecay   | f    | [0;1] | 0.5   | Filter Envelope Decay |
+| /envAttack  | envAttack  | f    | [0;1] | 0.5.0 | Filter Envelope Attack |
+| /envDecay   | envDecay   | f    | [0;1] | 0.5.0 | Filter Envelope Decay |
 
 ## Sampler
 
