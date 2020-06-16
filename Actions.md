@@ -74,10 +74,11 @@ If you combine these types, the payload has to be an array with the length of th
 
     valueType: ["i", "i", "f", "s"] -> payload: [23, 42, 5.23, "hello"]
 
-However there are scenarios where no payload is needed. In this case, the valueType must be true (T) or false (F) which will result in a number value of either 1 or 0:
+However there are scenarios where no payload is needed. In this case, the valueType must be true (T), false (F) or null (N) which will result in a number value of either 1 or 0:
 
 * true (T)
 * false (F)
+* null (N)
 
 The following _actionDef_
 ```
@@ -94,6 +95,8 @@ would result in the action
 This would set `sequencerRunning` to `1` (no payload needed).
 
 **A note on booleans:** There are two reasons why booleans are handled as numbers. First, the OSC specification has no native boolean type. Second, you can alter other values(*) with these valueTypes. This can come in handy to build _syntactic sugar_ to enhance your API. Imagine you have an action that sets a pointer. Then you can additionally define another action "/.../reset" with valueType "F" that sets the pointer to 0 and is easy to understand for users.
+
+"N" (null) results in a payload of 0 and is technically the same as "F". The difference is, that "F" has a meaning while an ",N" typed message shows that the value means nothing.
 
 (*): Both integer and float values can be set because in javascript they are technically the same.
 
