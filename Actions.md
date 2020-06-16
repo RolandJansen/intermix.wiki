@@ -19,7 +19,7 @@ type procedure = () => void;
 
 The _address_ of an action is an OSC address string. _typeTag_ defines the type of payload, _type_ is required by Redux and specifies the key in the Redux store. The _payload_ can be any value of type _number_ or _string_ or an array with a combination of them. Payload is optional. More on these terms later.
 
-Intermix distinguishes between integer and float values while javascript only knows the datatype number (which is always a 64bit float). The OSC type _blob_ is not supported.
+Intermix distinguishes between integer and float values while javascript only knows the datatype number (which is always a 64bit float). The OSC type _blob_ is mapped to the Javascript type ArrayBuffer.
 
 Normally you don't have to assemble those actions for yourself because intermix provides action-creator functions that are more convenient to use.
 
@@ -64,11 +64,12 @@ It should be noted that _method_ and _property_ here are not members of the plug
 
 ### typeTag
 
-An array with one or more strings that represent the datatype of the payload of an action. Intermix knows three primitive types:
+An array with one or more strings that represent the datatype of the payload of an action. Intermix knows four basic types:
 
 * Integer (i)
 * Float (f)
 * String (s)
+* Blob (b)
 
 If you combine these types, the payload has to be an array with the length of the valueType. The types must be used in the exact same order:
 
