@@ -32,8 +32,8 @@ An action definition is a plain object:
 interface IOscActionDef {
     address: string;
     typeTag: string;
+    type?: string;
     value?: number | string | (number | string)[] | ArrayBuffer | procedure;
-    valueName?: string;
     range?: [number, number];
     process?: reducerLogic;
     description?: string;
