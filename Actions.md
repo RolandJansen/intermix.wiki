@@ -99,7 +99,7 @@ For the sake of completeness there is another, intermix specific type called _pr
 
 * procedure (P)
 
-It can be used to send functions from one component to another. Normally you won't need it in plugins and, to be honest, this was simply done to inject an animate-function into the sequencer to get the UI in sync. There's simply no other way to avoid direct procedure calls which would break the abstraction.
+It can be used to send functions from one component to another. Normally you won't need this in plugins. To be honest, it was simply done to inject an animate-function into the sequencer to get the UI in sync. There's simply no other way to avoid direct procedure calls which would break the abstraction.
 
 ```
 const selectNextSeqRow = (step) => {
