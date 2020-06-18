@@ -75,7 +75,7 @@ If you combine these types, the payload has to be an array with the length of th
 
     valueType: ["i", "i", "f", "s"] -> payload: [23, 42, 5.23, "hello"]
 
-However there are scenarios where no payload is needed. In this case, the valueType must be true (T), false (F) or null (N) which will result in a number value of either 1 or 0:
+However there are scenarios where no payload is needed. In this case, the typeTag must be true (T), false (F) or null (N) which will result in a number value of either 1 or 0:
 
 * true (T)
 * false (F)
@@ -85,7 +85,7 @@ The following _actionDef_
 ```
 {
     address: "/sequencer/start",
-    valueType: ["T"],
+    typeTag: ",T",
     valueName: sequencerRunning,
 }
 ```
@@ -94,6 +94,12 @@ would result in the action
     { address: "/sequencer/start" }
 
 This would set `sequencerRunning` to `1` (no payload needed).
+
+For the sake of completeness there is another, intermix specific type called _procedure_:
+
+* procedure (P)
+
+It can be used to send functions from one component to another. Normally you won't need it in plugins and, to be honest, this was simply done to inject an animate-function into the sequencer to get the UI in sync. There's simply no other way to avoid direct procedure calls which would break the abstraction.
 
 **A note on booleans:** There are two reasons why booleans are handled as numbers. First, the OSC specification has no native boolean type. Second, you can alter other values(*) with these valueTypes. This can come in handy to build _syntactic sugar_ to enhance your API. Imagine you have an action that sets a pointer. Then you can additionally define another action "/.../reset" with valueType "F" that sets the pointer to 0 and is easy to understand for users.
 
