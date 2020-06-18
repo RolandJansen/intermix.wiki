@@ -104,7 +104,7 @@ It can be used to send functions from one component to another. Normally you won
 ```
 const selectNextSeqRow = (step) => {
     if (step % 4 === 0) {
-        stepSequencer.next();
+        stepSequencerUI.next();
     }
 }
 
