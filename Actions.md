@@ -101,6 +101,20 @@ For the sake of completeness there is another, intermix specific type called _pr
 
 It can be used to send functions from one component to another. Normally you won't need it in plugins and, to be honest, this was simply done to inject an animate-function into the sequencer to get the UI in sync. There's simply no other way to avoid direct procedure calls which would break the abstraction.
 
+```
+const selectNextSeqRow = (step) => {
+    if (step % 4 === 0) {
+        stepSequencer.next();
+    }
+}
+
+const actionWithFunctionAsPayload = {
+    address: "/intermix/plugins/{UID}/animate",
+    typeTag: ",P",
+    payload: selectNextSeqRow,
+}
+```
+
 **A note on booleans:** There are two reasons why booleans are handled as numbers. First, the OSC specification has no native boolean type. Second, you can alter other values(*) with these valueTypes. This can come in handy to build _syntactic sugar_ to enhance your API. Imagine you have an action that sets a pointer. Then you can additionally define another action "/.../reset" with valueType "F" that sets the pointer to 0 and is easy to understand for users.
 
 "N" (null) results in a payload of 0 and is technically the same as "F". The difference is, that "F" has a meaning while an ",N" typed message shows that the value means nothing.
