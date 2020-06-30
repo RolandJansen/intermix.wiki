@@ -1,3 +1,10 @@
+The branch on which the homepage is maintained is _homepage_. Docusaurus V2 is used as framework.
+
+Start the watcher:
+
+`npm run start`
+
+
 This page is a collection of notes about the homepage setup.
 
 I use [Jekill](https://jekyllrb.com) to generate the intermix homepage from different information sources such as the readme/changelog/license files, html pages from tsdoc and wiki pages from this repo.
