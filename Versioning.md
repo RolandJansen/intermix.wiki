@@ -8,7 +8,7 @@ The command `npm version` increases the version number in package.json, sets a n
 
     $ npm version minor
     $ git push --follow-tags
-    $ npm login --registry=https://npm.pkg.github.com/   # authenticate
+    $ npm login --registry=https://registry.npmjs.org/   # authenticate
     $ npm publish
 
 You can drop the `--follow-tags` flag by adding it to your config:
