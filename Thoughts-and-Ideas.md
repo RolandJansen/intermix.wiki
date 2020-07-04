@@ -41,3 +41,22 @@ state.plugins.instruments.<uid>
 }
 state.presets.<uid>.<number>
 ```
+
+---
+
+## Audio Routing
+
+First I thought I would build some kind of bare mixing console but that would not fit into the framework idea. It would be limited to what I think how an audio app should work. Intermix should be a framework and not a bare audioapp. Instead it would be better to build smaller routing components that people can use in whatever way they want.
+
+Currently I have two components in mind
+
+* Patchbay
+* Bus
+
+A patchbay would be something that is pretty much the same as the hardware thing. It's basically the same as connecting components directly but here you have it in one place and it's a higher level abstraction with a few convenience functions. It could also have presets and could be half/full normalized like in hardware.
+
+A bus is the same like an auxiliary in a console. It sums lots of signals into one and routes it to one or more outputs. It could also have volume, direct listening (solo), presets and convenience functions.
+
+If there's need for more, it can be added by writing another plugin. This approach can be realized much faster than a fully-fledged mixing console.
+
+To get things connected, all plugins should have actions for audio routing. Probably even build in event handlers so that developers don't have to care.
