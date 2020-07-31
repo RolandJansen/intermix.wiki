@@ -21,8 +21,6 @@ Additional Types
 
 ## System
 
-
-
 **Prefix:** /intermix/system
 
 Messages that get processed by the intermix core. They're normally just used intermally so app/plugin developers don't have to deal with them.
@@ -39,6 +37,8 @@ Messages that get processed by the intermix core. They're normally just used int
 **Plugin Type:** Instrument
 
 **Prefix:** /intermix/plugin/{UID}
+
+Common tasks. Every instrument plugin will have these messages attached when added to the registry.
 
 | OSC Address  | Value Name | Type  | Range | Since | Comment |
 | ---          | ---        | ---   | ---   | ---   | ---     |
