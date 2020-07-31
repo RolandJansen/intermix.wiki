@@ -21,12 +21,18 @@ Additional Types
 
 ## System
 
+
+
 **Prefix:** /intermix/system
 
-| OSC Address  | Value Name | Type  | Range | Since | Comment |
-| ---          | ---        | ---   | ---   | ---   | ---     |
-| /remove      | -          | s     | none  | 0.5.0 | Deletes an item from the store (payload is the item ID) |
+Messages that get processed by the intermix core. They're normally just used intermally so app/plugin developers don't have to deal with them.
 
+| OSC Address   | Value Name   | Type | Range | Since | Comment |
+| ---           | ---          | ---  | ---   | ---   | ---     |
+| /addPlugin    | addPlugin    | s    | none  | 0.5.0 | Adds a plugin-reference to the store. Payload is the item ID. |
+| /removePlugin | removePlugin | s    | none  | 0.5.0 | Removes a plugin-reference from the store. Payload is the item ID. |
+| /addPart      | addPart      | s    | none  | 0.5.0 | Adds a part-reference to the store. Payload is the item ID. |
+| /removePart   | removePart   | s    | none  | 0.5.0 | Removes a part-reference to the store. Payload is the item ID. |
 
 ## Common Messages for Instruments
 
