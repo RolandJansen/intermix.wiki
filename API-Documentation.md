@@ -36,8 +36,12 @@ Additional Types
 
 | OSC Address  | Value Name | Type  | Range | Since | Comment |
 | ---          | ---        | ---   | ---   | ---   | ---     |
-| /note        | note       | siiff | none  | 0.5.0 | A note value with velocity |
-| /volume      | volume     | sff   | none  | 0.5.0 | loudness of all plugin voices |
+| /note        | note       | siiff | none  | 0.5.0 | name, note-value, velocity, duration, starttime |
+| /volume      | volume     | sff   | none  | 0.5.0 | name, loudness-value, starttime |
+| /savePreset  | savePreset | s     | none  | 0.6.0 | saves all properties defined in 'actionDefs' to a preset |
+| /loadPreset  | loadPreset | s     | none  | 0.6.0 | loads a preset and changes plugin settings accordingly |
+| /presetSlotNumber | presetSlotNumber | i | none | 0.6.0 | sets the preset slot that presets can be loaded from or saved to |
+| /presetSlotName | presetSlotName | s | none | 0.6.0 | sets the name of a preset to the current slot |
 
 ## Sequencer
 
