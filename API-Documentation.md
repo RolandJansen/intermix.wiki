@@ -65,7 +65,7 @@ Common tasks. Every instrument plugin will have these messages attached when add
 | /loopStart      | loopStart        | i    | none    | 0.5.0 | sets the loop startpoint in steps |
 | /loopEnd        | loopEnd          | i    | none    | 0.5.0 | sets the loop endpoint in steps |
 | /loopActivate   | loopActive       | T    | none    | 0.5.0 | sets the loop active |
-| /loopInactivate | loopActive       | F    | none    | 0.5.0 | sets the loop inactive |
+| /loopDeactivate | loopActive       | F    | none    | 0.5.0 | sets the loop inactive |
 | /activeStep     | activeStep  | i    | none    | 0.5.0 | Chooses the step where the next operation will take place |
 | /addPart        | addedPart        | s    | none    | 0.5.0 | Adds a part reference to the active step |
 | /removePart     | removedPart      | s    | none    | 0.5.0 | Removes a part reference from the active step |
